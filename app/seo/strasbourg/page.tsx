@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import SiteHeader from '../../../components/SiteHeader';
 import SiteFooter from '../../../components/SiteFooter';
 import { SeoGeoSection, Contact, FaqSection } from '../../../components/Home';
+import Pg from '../../../components/Pg';
 
 export const metadata: Metadata = {
  title: 'Référencement SEO à Strasbourg | SEOKRAFT',
@@ -25,7 +26,7 @@ const seoFaqs: [string, string][] = [
 ];
 
 export default function SeoStrasbourgPage() {
- return <><SiteHeader/><main>
+ return <Pg p="seo-strasbourg" k="crea"><SiteHeader/><main>
   <section className="hero hero-text" id="accueil"><div className="hero-top"><span className="eyebrow"><span className="eyebrow-dot"/> SEO · STRASBOURG · ALSACE</span><span className="hero-aside">RÉFÉRENCEMENT NATUREL<br/>SEO LOCAL</span></div><div className="hero-layout"><div className="hero-copy"><h1>Référencement SEO <em>à Strasbourg</em><span className="olive-dot">.</span></h1><p className="hero-question">Votre site existe, mais vos futurs clients ne le trouvent pas sur Google ?</p><p>Votre site doit être compréhensible pour Google, utile pour vos visiteurs et capable de présenter clairement votre activité. SEOKRAFT accompagne les entreprises de Strasbourg et d’Alsace dans l’amélioration de leur référencement naturel.</p><div className="hero-actions"><a className="button button-olive" href="#contact">Parlons de votre site <ArrowUpRight size={17}/></a><a className="hero-call-button" href="/rendez-vous">Réserver un appel <ArrowUpRight size={17}/></a></div></div></div><a href="#besoins" className="scroll-cue">DÉCOUVRIR NOTRE APPROCHE <span>↓</span></a></section>
 
   <section className="intro-scene" id="besoins" aria-label="Une stratégie SEO adaptée à votre activité"><span className="eyebrow light">UNE STRATÉGIE ADAPTÉE À VOTRE ACTIVITÉ</span><h2>Être trouvé par<br/><em>les bons clients.</em></h2><p>Artisan, prestataire de services, commerce ou entreprise B2B : les recherches de vos futurs clients ne sont pas toutes les mêmes. Le travail commence par comprendre votre offre, votre zone géographique et les pages dont vous avez réellement besoin.</p></section>
@@ -37,5 +38,5 @@ export default function SeoStrasbourgPage() {
 
   <FaqSection items={seoFaqs} title={['Référencement SEO : ', 'vos questions.']}/>
   <Contact/>
- </main><SiteFooter/></>;
+ </main><SiteFooter/></Pg>;
 }

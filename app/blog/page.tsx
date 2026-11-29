@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import SiteHeader from '../../components/SiteHeader';
 import SiteFooter from '../../components/SiteFooter';
 import { articles, nbsp } from '../../components/articles';
+import Pg from '../../components/Pg';
 
 export const metadata: Metadata = {
  title: 'Blog : sites internet, SEO et visibilité en ligne | SEOKRAFT',
@@ -19,7 +20,7 @@ function ArticleLines({ list }: { list: typeof articles }) {
 }
 
 export default function BlogIndex() {
- return <><SiteHeader/><main>
+ return <Pg p="blog"><SiteHeader/><main>
   <section className="work-section page-intro">
    <div className="section-head"><div><span className="eyebrow"><span className="eyebrow-dot"/> LE BLOG SEOKRAFT</span><h1>Des conseils clairs.<br/><em>Pour un site qui travaille.</em></h1></div><p>Créer ou refaire votre site, comprendre les prix, être trouvé sur Google et dans les réponses des IA : des réponses concrètes aux questions que se posent les entreprises.</p></div>
   </section>
@@ -34,5 +35,5 @@ export default function BlogIndex() {
    <ArticleLines list={seoArticles}/>
   </section>
 
- </main><SiteFooter/></>;
+ </main><SiteFooter/></Pg>;
 }

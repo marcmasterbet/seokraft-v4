@@ -7,6 +7,7 @@ import Brand from '../../components/Brand';
 import SiteHeader from '../../components/SiteHeader';
 import SiteFooter from '../../components/SiteFooter';
 import { StudioSection } from '../../components/Home';
+import Pg from '../../components/Pg';
 
 export const metadata: Metadata = {
   title: 'À propos | Marc Bretzner & Jeff Bond — SEOKRAFT',
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 export default function APropos() {
- return <div className="about-page">
+ return <Pg p="a-propos"><div className="about-page">
   <SiteHeader/>
   <main>
    <section className="about-intro"><span className="about-kicker">À PROPOS · SEOKRAFT</span><h1>Des sites qui ont du sens.<br/><em>Des mots qui font la différence.</em></h1><p>Un site internet ne se résume pas à son apparence. Il doit raconter votre activité avec justesse, donner confiance et faciliter le passage à l’action. C’est cette conviction qui réunit nos expertises.</p></section>
@@ -26,5 +27,5 @@ export default function APropos() {
    <StudioSection/>
    <section className="about-method"><span className="about-kicker">NOTRE APPROCHE</span><h2>Deux expertises.<br/><em>Un même objectif : votre projet.</em></h2><p>Marc pilote la conception et le développement web. Jeff intervient en tant que partenaire indépendant sur la stratégie éditoriale et le copywriting, selon le périmètre convenu pour chaque projet. Vous bénéficiez ainsi d’un site pensé autant pour l’expérience de vos visiteurs que pour la qualité de votre message.</p><Link href="/rendez-vous" className="about-button">Discutons de votre projet <ArrowUpRight size={18}/></Link></section>
   </main><SiteFooter/>
- </div>;
+ </div></Pg>;
 }

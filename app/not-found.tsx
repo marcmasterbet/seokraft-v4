@@ -2,11 +2,12 @@ import type { Metadata } from 'next';
 import { ArrowUpRight } from 'lucide-react';
 import SiteHeader from '../components/SiteHeader';
 import SiteFooter from '../components/SiteFooter';
+import Pg from '../components/Pg';
 
 export const metadata: Metadata = { title: 'Page introuvable | SEOKRAFT', robots: { index: false, follow: true } };
 
 export default function NotFound() {
- return <><SiteHeader/><main>
+ return <Pg p="page-introuvable" k="e404"><SiteHeader/><main>
   <section className="work-section page-intro">
    <div className="section-head"><div><span className="eyebrow"><span className="eyebrow-dot"/> ERREUR 404</span><h1>Cette page n’existe pas<br/><em>ou a été déplacée.</em></h1></div><p>Le lien que vous avez suivi est peut-être ancien. Voici les pages les plus utiles pour continuer.</p></div>
   </section>
@@ -18,5 +19,5 @@ export default function NotFound() {
     <a href="/rendez-vous" className="expertise-item"><span>Réserver un appel</span><p>Un échange gratuit de 20 minutes pour parler de votre projet.</p><ArrowUpRight aria-hidden="true"/></a>
    </div>
   </section>
- </main><SiteFooter/></>;
+ </main><SiteFooter/></Pg>;
 }

@@ -116,9 +116,9 @@ export default function Testimonials() {
 
  return <section className="testimonials-section" id="avis" aria-labelledby="avis-titre">
   <div className="tm-head">
-   <span className="eyebrow light">{recommandations.eyebrow}</span>
-   <h2 id="avis-titre">{nbsp(recommandations.title[0].trimEnd())}<br/><em>{nbsp(recommandations.title[1])}</em></h2>
-   {recommandations.paragraphs.map(p => <p key={p}>{nbsp(p)}</p>)}
+   <div><span className="eyebrow light">{recommandations.eyebrow}</span>
+   <h2 id="avis-titre">{nbsp(recommandations.title[0].trimEnd())}<br/><em>{nbsp(recommandations.title[1])}</em></h2></div>
+   <div className="tm-copy">{recommandations.paragraphs.map(p => <p key={p}>{nbsp(p)}</p>)}</div>
   </div>
   <div className="tm-viewport">
    <div className="tm-track" style={{ '--tm-duration': `${base.length * 9}s` } as React.CSSProperties}>

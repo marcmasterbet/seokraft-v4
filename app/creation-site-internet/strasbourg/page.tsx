@@ -5,6 +5,7 @@ import SiteFooter from '../../../components/SiteFooter';
 import Testimonials from '../../../components/Testimonials';
 import { faqPratique } from '../../../components/faqPratique';
 import { PricingTeaser, ProblemSection, FaqSection, Contact } from '../../../components/Home';
+import Pg from '../../../components/Pg';
 
 export const metadata: Metadata = {
  title: 'Création de site internet à Strasbourg | SEOKRAFT',
@@ -29,7 +30,7 @@ const guides = [
 ];
 
 export default function CreationSiteStrasbourg() {
- return <><SiteHeader/><main>
+ return <Pg p="creation-site-internet-strasbourg" k="crea"><SiteHeader/><main>
   <section className="hero hero-text" id="accueil"><div className="hero-top"><span className="eyebrow"><span className="eyebrow-dot"/> CRÉATION DE SITE INTERNET · STRASBOURG · ALSACE</span><span className="hero-aside">CRÉATION DE SITES INTERNET<br/>SOLUTIONS WEB SUR MESURE</span></div><div className="hero-layout"><div className="hero-copy"><h1>Création de site internet <em>à Strasbourg</em><span className="olive-dot">.</span></h1><p className="hero-question">Vous êtes artisan, indépendant, association ou dirigeant de TPE à Strasbourg ou en Alsace, et vous avez besoin d’un site qui inspire confiance ?</p><p>SEOKRAFT conçoit des sites internet professionnels, modernes et sur mesure, qui présentent clairement votre activité et donnent envie à vos futurs clients de vous contacter.</p><div className="hero-actions"><a className="button button-olive" href="#contact">Parlons de votre projet <ArrowUpRight size={17}/></a><a className="hero-call-button" href="/rendez-vous">Réserver un appel <ArrowUpRight size={17}/></a></div></div></div><a href="#besoins" className="scroll-cue">DÉCOUVRIR NOTRE APPROCHE <span>↓</span></a></section>
 
   <ProblemSection/>
@@ -46,5 +47,5 @@ export default function CreationSiteStrasbourg() {
 
   <FaqSection items={faqs}/>
   <Contact/>
- </main><SiteFooter/></>;
+ </main><SiteFooter/></Pg>;
 }

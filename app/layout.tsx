@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import './fonts.css';
 import './globals.css';
+import './refonte.css';
 import BackToTop from '../components/BackToTop';
 import AnalyticsConsent from '../components/AnalyticsConsent';
 import NoelBand from '../components/NoelBand';

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
+import Pg from './Pg';
 import { relatedArticles, nbsp } from './articles';
 
 type Article = { title: string; eyebrow: string; intro: string; sections: {heading:string; paragraphs:string[]}[]; conclusion:string; slug:string; date?:string; published?:string };
@@ -14,7 +15,7 @@ function withLinks(text:string){
 
 export default function BlogArticle({article}:{article:Article}) {
  const schema={'@context':'https://schema.org','@type':'BlogPosting',headline:article.title,description:article.intro,datePublished:article.published??article.date,dateModified:article.date,inLanguage:'fr-FR',mainEntityOfPage:'https://www.seokraft.fr/blog/'+article.slug,author:{'@type':'Person',name:'Marc Bretzner',url:'https://www.seokraft.fr/a-propos'},publisher:{'@type':'Organization',name:'SEOKRAFT',url:'https://www.seokraft.fr'}};
- return <><SiteHeader/><main>
+ return <Pg p="article"><SiteHeader/><main>
   <article>
    {article.date&&<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/>}
    <header className="work-section page-intro article-head">
@@ -37,5 +38,5 @@ export default function BlogArticle({article}:{article:Article}) {
    <div className="expertise-lines">{relatedArticles(article.slug).map(a=><a href={`/blog/${a.slug}`} className="expertise-item" key={a.slug}><span>{nbsp(a.title)}</span><p>{nbsp(a.text)}</p><ArrowUpRight aria-hidden="true"/></a>)}</div>
   </section>
 
- </main><SiteFooter/></>;
+ </main><SiteFooter/></Pg>;
 }

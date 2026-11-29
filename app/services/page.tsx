@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { ArrowUpRight } from 'lucide-react';
 import SiteHeader from '../../components/SiteHeader';
 import SiteFooter from '../../components/SiteFooter';
+import Pg from '../../components/Pg';
 
 const description = 'Les services de SEOKRAFT à Strasbourg : création de site internet, refonte de site et référencement local. Textes et SEO inclus, tarif annoncé avant de commencer.';
 export const metadata: Metadata = {
@@ -27,7 +28,7 @@ const services = [
 ];
 
 export default function ServicesPage() {
- return <><SiteHeader/><main>
+ return <Pg p="services"><SiteHeader/><main>
   <section className="hero hero-text" id="accueil"><div className="hero-layout"><div className="hero-copy"><h1>Mes services<span className="olive-dot">.</span></h1><p className="hero-question">Créer votre site, le refaire ou le rendre visible sur Google : trois besoins, une même exigence.</p><p>Chaque site est fait sur mesure, avec des textes écrits pour convaincre et un référencement local pensé dès le départ. Le prix est annoncé avant de commencer.</p><div className="hero-actions">{services.map(s => <a key={s.id} className="services-jump" href={`#${s.id}`}>{s.title}</a>)}</div></div></div></section>
 
   {services.map((s, i) => <section className={`expertise-section services-block${i % 2 ? ' services-alt' : ''}`} id={s.id} key={s.id}>
@@ -36,5 +37,5 @@ export default function ServicesPage() {
   </section>)}
 
   <section className="home-cta"><h2>Vous ne savez pas par où commencer ?<br/><em>Faites auditer votre site gratuitement.</em></h2><div className="home-cta-actions"><a className="button button-olive" href="/audit-gratuit">Audit gratuit de mon site <ArrowUpRight size={17}/></a><a className="button home-cta-light" href="/rendez-vous">Réserver un appel de 20 min <ArrowUpRight size={17}/></a><a className="home-cta-link" href="/contact">Écrire un message <ArrowUpRight size={16}/></a></div></section>
- </main><SiteFooter/></>;
+ </main><SiteFooter/></Pg>;
 }

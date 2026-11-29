@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import CardPage from '../../components/CardPage';
+import Pg from '../../components/Pg';
 
 export const metadata: Metadata = {
  title: 'Marc Bretzner | SEOKRAFT',
@@ -8,4 +9,4 @@ export const metadata: Metadata = {
  robots: { index: false, follow: true },
 };
 
-export default function Page(){return <CardPage/>}
+export default function Page(){return <Pg p="carte"><CardPage/></Pg>}
