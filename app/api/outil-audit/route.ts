@@ -24,8 +24,8 @@ export async function POST(request: Request) {
   if (blocked(ip)) return NextResponse.json({ error: 'Trop d’essais, réessayez plus tard.' }, { status: 429 });
   if (!authorised(request)) { fails.get(ip)!.push(Date.now()); if (fails.size > 5000) fails.clear(); return NextResponse.json({ error: 'Accès refusé' }, { status: 401 }); }
   try {
-    const data = (await request.json()) as { url?: unknown; prenom?: unknown; recherche?: unknown };
-    const run = await createFactAudit(typeof data.url === 'string' ? data.url : '', typeof data.recherche === 'string' ? data.recherche : '');
+    const data = (await request.json()) as { url?: unknown; prenom?: unknown; recherche?: unknown; recent?: unknown };
+    const run = await createFactAudit(typeof data.url === 'string' ? data.url : '', typeof data.recherche === 'string' ? data.recherche : '', data.recent === true);
     /* Le bulletin est rangé dans la fiche du prospect (créée si besoin, étape « À contacter »). */
     let crmId = '';
     try {

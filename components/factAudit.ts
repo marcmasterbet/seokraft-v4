@@ -261,7 +261,13 @@ export function buildFactReport(r: AuditResult, speed: Speed | null): { report: 
     const query = m?.[1] ?? 'votre métier + votre ville'; const when = m?.[2] ?? ''; const pos = Number(m?.[3] ?? 0); const depth = Number(m?.[4] ?? 30);
     const rivals = m?.[5] ?? '';
     const page = Math.ceil(pos / 10);
-    add({ id: 'serp', label: 'Trouvé sur Google (métier + ville)', status: sp.status, rank: sp.status === 'bad' ? 98 : 89, weight: 5,
+    const age = ck('site-age');
+    /* Site de moins de 6 mois : Google n'a pas encore eu le temps de le classer. Le constat est montré, sans plafonner la note. */
+    if (age && sp.status !== 'ok') add({ id: 'serp-young', label: 'Trouvé sur Google (site récent)', status: 'warn', rank: 66, weight: 2,
+      title: `Votre site est récent : Google ne l’affiche pas encore pour ${q(query)}`,
+      text: 'Un site neuf n’apparaît pas tout de suite : Google met en général plusieurs mois à lui faire confiance et à le classer. C’est normal à ce stade, mais ce sont les premiers mois qui décident de la suite : c’est maintenant qu’il faut lui donner les bons signaux (métier et ville dans les titres, une page par service, fiche Google, premiers avis).',
+      proof: `${age.detail} Recherche ${q(query)} faite sur Google France${when ? ` le ${when}` : ''} : ${pos ? `votre site est en position ${pos}` : `votre site n’apparaît pas encore dans les ${depth} premiers résultats`}.${rivals ? ` Sites affichés en tête : ${rivals}.` : ''}` });
+    else add({ id: 'serp', label: 'Trouvé sur Google (métier + ville)', status: sp.status, rank: sp.status === 'bad' ? 98 : 89, weight: 5,
       title: sp.status === 'bad' ? `Quand on cherche ${q(query)} sur Google, votre site n’apparaît pas` : `Sur Google, votre site n’arrive qu’en ${page}ᵉ page pour ${q(query)}`,
       text: sp.status === 'bad'
         ? `C’est la recherche que font vos futurs clients quand ils ne vous connaissent pas encore. Elle a été faite pour vous : votre site n’est dans aucune des premières pages de résultats. Ces clients-là ${rivals ? `trouvent ${rivals}` : 'trouvent vos concurrents'}, et ne savent pas que vous existez.`

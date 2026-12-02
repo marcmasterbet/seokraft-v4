@@ -12,6 +12,7 @@ export default function AuditTool() {
   const [url, setUrl] = useState('');
   const [firstName, setFirstName] = useState('');
   const [search, setSearch] = useState('');
+  const [recent, setRecent] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [b, setB] = useState<Result | null>(null);
@@ -28,7 +29,7 @@ export default function AuditTool() {
   async function run(e: FormEvent) {
     e.preventDefault(); setError(''); setB(null); setCopied(false); setBusy(true);
     try {
-      const r = await fetch('/api/outil-audit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-audit-key': key }, body: JSON.stringify({ url, prenom: firstName, recherche: search }) });
+      const r = await fetch('/api/outil-audit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-audit-key': key }, body: JSON.stringify({ url, prenom: firstName, recherche: search, recent }) });
       const d = await r.json().catch(() => ({}));
       if (r.status === 401) { setLogged(false); try { sessionStorage.removeItem(KEY_STORE); } catch {} throw new Error('Mot de passe incorrect.'); }
       if (!r.ok) throw new Error(d.error || 'Analyse impossible.');
@@ -51,6 +52,7 @@ export default function AuditTool() {
         <label>Adresse du site<input value={url} onChange={(e) => setUrl(e.target.value)} placeholder="monentreprise.fr" required /></label>
         <label>Prénom du contact <small>(pour le mail)</small><input value={firstName} onChange={(e) => setFirstName(e.target.value)} placeholder="Facultatif" /></label>
         <label>Recherche Google à tester <small>(métier + ville)</small><input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Facultatif : trouvée automatiquement si possible" /></label>
+        <label style={{ display: 'flex', alignItems: 'center', gap: 8 }}><input type="checkbox" checked={recent} onChange={(e) => setRecent(e.target.checked)} style={{ width: 'auto' }} />Site récent (moins de 6 mois) <small>: ne pas le noter comme introuvable</small></label>
         <span />
         <button className="button button-olive" type="submit" disabled={busy}>{busy ? 'Audit en cours…' : 'Lancer l’audit'}</button>
       </form>

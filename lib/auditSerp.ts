@@ -61,3 +61,23 @@ export async function serpCheck(r: AuditResult, forced = ''): Promise<Check | nu
       advice: pos && pos <= 10 ? 'Rien à faire.' : 'Travailler le référencement local : métier et ville dans les titres, une page par service, fiche Google à jour.' };
   } catch { return null; }
 }
+
+/* Site récent : Google met plusieurs mois à classer un nouveau site, il serait injuste de le noter comme « introuvable ».
+   On lit la date d'enregistrement du nom de domaine dans le registre public (RDAP). Inconnue = site traité normalement. */
+export const YOUNG_DAYS = 183;
+const registrable = (host: string) => { const p = host.replace(/^www\./, '').split('.'); const three = p.length > 2 && /^(co|com|org|net|gouv|asso|tm)$/.test(p[p.length - 2]) && p[p.length - 1].length === 2; return p.slice(three ? -3 : -2).join('.'); };
+export async function siteAgeCheck(host: string, declaredRecent = false): Promise<Check | null> {
+  const mk = (detail: string): Check => ({ id: 'site-age', cat: 'google', label: 'Ancienneté du site', status: 'warn', detail, advice: 'Laisser à Google le temps de classer le site, et travailler dès maintenant le référencement local.' });
+  if (declaredRecent) return mk('Site indiqué comme récent (moins de 6 mois).');
+  try {
+    const res = await fetch(`${process.env.RDAP_BASE_URL || 'https://rdap.org/domain/'}${registrable(host)}`, { signal: AbortSignal.timeout(8000), headers: { accept: 'application/rdap+json' } });
+    if (!res.ok) return null;
+    const data = (await res.json()) as { events?: { eventAction?: string; eventDate?: string }[] };
+    const reg = data.events?.find((e) => e.eventAction === 'registration')?.eventDate;
+    const t = reg ? new Date(reg).getTime() : NaN;
+    if (Number.isNaN(t)) return null;
+    const days = Math.floor((Date.now() - t) / 86400000);
+    if (days < 0 || days >= YOUNG_DAYS) return null;
+    return mk(`Nom de domaine enregistré le ${frDay(new Date(t))} (il y a ${days < 45 ? `${days} jours` : `${Math.round(days / 30)} mois`}).`);
+  } catch { return null; }
+}
