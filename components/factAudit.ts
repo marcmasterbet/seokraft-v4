@@ -25,7 +25,8 @@ export type FactReport = {
   baseLine: string;         // phrase sous les forces
 };
 
-const SCORE: Record<Status, number> = { ok: 1, warn: 0.5, bad: 0 };
+/* Barème durci le 02/12/2026 : un défaut « à améliorer » ne rapporte plus que 40 % des points. */
+const SCORE: Record<Status, number> = { ok: 1, warn: 0.4, bad: 0 };
 const half = (n: number) => Math.round(n * 2) / 2;
 const q = (s: string) => `« ${s} »`;
 
@@ -84,7 +85,7 @@ export function buildFactReport(r: AuditResult, speed: Speed | null): { report: 
 
   /* 5. Vitesse sur téléphone (mesure officielle de Google) */
   const p = speed?.performance ?? null;
-  if (p !== null) add({ id: 'speed', label: 'Vitesse sur téléphone (mesure Google)', status: p < 50 ? 'bad' : p < 80 ? 'warn' : 'ok', rank: p < 50 ? 81 : 52, weight: 3,
+  if (p !== null) add({ id: 'speed', label: 'Vitesse sur téléphone (mesure Google)', status: p < 50 ? 'bad' : p < 90 ? 'warn' : 'ok', rank: p < 50 ? 81 : 52, weight: 4,
     title: p < 50 ? 'Votre site est lent sur téléphone' : 'Votre site pourrait s’afficher plus vite sur téléphone',
     text: p < 50
       ? `Sur téléphone, un visiteur n’attend pas : si la page tarde, il revient en arrière et clique sur le concurrent suivant. Google mesure votre site à ${p}/100 sur téléphone : beaucoup de visiteurs partent avant même de voir votre page.`
@@ -253,6 +254,52 @@ export function buildFactReport(r: AuditResult, speed: Speed | null): { report: 
     proof: ct.detail,
     strength: 'Un bouton invite à vous contacter dès l’arrivée.' });
 
+  /* 20. Visibilité réelle : la recherche « métier + ville » a été faite sur Google (lib/auditSerp.ts). */
+  const sp = ck('serp');
+  if (sp) {
+    const m = /Recherche « (.+?) » du (.+?) : (?:position (\d+)|absent des (\d+) premiers résultats)\.(?: En tête : (.+)\.)?$/.exec(sp.detail);
+    const query = m?.[1] ?? 'votre métier + votre ville'; const when = m?.[2] ?? ''; const pos = Number(m?.[3] ?? 0); const depth = Number(m?.[4] ?? 30);
+    const rivals = m?.[5] ?? '';
+    const page = Math.ceil(pos / 10);
+    add({ id: 'serp', label: 'Trouvé sur Google (métier + ville)', status: sp.status, rank: sp.status === 'bad' ? 98 : 89, weight: 5,
+      title: sp.status === 'bad' ? `Quand on cherche ${q(query)} sur Google, votre site n’apparaît pas` : `Sur Google, votre site n’arrive qu’en ${page}ᵉ page pour ${q(query)}`,
+      text: sp.status === 'bad'
+        ? `C’est la recherche que font vos futurs clients quand ils ne vous connaissent pas encore. Elle a été faite pour vous : votre site n’est dans aucune des premières pages de résultats. Ces clients-là ${rivals ? `trouvent ${rivals}` : 'trouvent vos concurrents'}, et ne savent pas que vous existez.`
+        : `Presque personne ne va au-delà de la première page de résultats. Sur cette recherche, votre site apparaît en position ${pos} : la plupart des clients ont déjà appelé un concurrent avant d’arriver jusqu’à vous.`,
+      proof: `Recherche ${q(query)} faite sur Google France${when ? ` le ${when}` : ''}, sans historique de navigation : ${sp.status === 'bad' ? `votre site est absent des ${depth} premiers résultats` : `votre site est en position ${pos}`}.${rivals ? ` Sites affichés en tête : ${rivals}.` : ''} Le classement peut varier selon le lieu et le jour.`,
+      strength: `Il apparaît en première page de Google pour ${q(query)}.` });
+  }
+
+  /* 21. Preuves de sérieux et avis clients. « Aucune preuve » comprend déjà l'absence d'avis : compté une seule fois. */
+  const pr = ck('proof'); const rv = ck('reviews');
+  const noProof = !!pr && pr.status !== 'ok' && /^Aucune preuve/i.test(pr.detail);
+  if (pr) add({ id: 'proof', label: 'Preuves de sérieux', status: pr.status === 'ok' ? 'ok' : noProof ? 'bad' : 'warn', rank: noProof ? 79 : 38, weight: 3,
+    title: noProof ? 'Rien sur votre site ne prouve votre sérieux' : 'Votre site montre peu de preuves de votre sérieux',
+    text: noProof
+      ? 'Un client qui hésite entre deux entreprises choisit celle qui montre ce qu’elle a fait : avis de clients, réalisations, années d’expérience, labels, garanties. Votre site n’en montre aucune : il doit vous croire sur parole, et il préfère le concurrent qui le rassure.'
+      : 'Vos avis clients rassurent, mais un client qui compare cherche aussi du concret : réalisations en photo, années d’expérience, labels ou garanties. Votre site n’en montre pas.',
+    proof: pr.detail,
+    strength: 'Il montre des preuves concrètes de votre sérieux.' });
+  if (rv && !noProof) add({ id: 'reviews', label: 'Avis clients visibles', status: rv.status === 'ok' ? 'ok' : 'bad', rank: 72, weight: 2,
+    title: 'Aucun avis client n’est visible sur votre site',
+    text: 'Avant de contacter une entreprise qu’il ne connaît pas, un client cherche ce qu’en disent les autres. Sur votre site, il ne trouve aucun avis : rien ne le rassure, et il se tourne vers le concurrent qui affiche les siens.',
+    proof: rv.detail,
+    strength: 'Des avis de clients sont visibles sur le site.' });
+
+  /* 22. Photos de l'activité (seule l'absence totale compte) */
+  const pho = ck('photos');
+  if (pho) add({ id: 'photos', label: 'Photos de l’activité', status: pho.status === 'bad' ? 'bad' : 'ok', rank: 50, weight: 1,
+    title: 'Votre page d’accueil ne montre aucune photo',
+    text: 'Un client qui ne vous connaît pas veut voir à qui il a affaire : votre travail, vos locaux, votre équipe. Sans aucune photo, votre page d’accueil ne lui montre rien de concret et ne le rassure pas.',
+    proof: pho.detail });
+
+  /* 23. Adresse e-mail au nom de l'entreprise */
+  const em = ck('email-pro');
+  if (em) add({ id: 'email', label: 'Adresse e-mail professionnelle', status: em.status === 'ok' ? 'ok' : 'warn', rank: 27, weight: 1,
+    title: 'Votre adresse e-mail n’est pas au nom de votre entreprise',
+    text: 'Une adresse personnelle (Gmail, Orange…) fait moins professionnel qu’une adresse à votre nom, et vos réponses finissent plus souvent dans les courriers indésirables de vos clients.',
+    proof: em.detail });
+
   /* Note : moyenne pondérée des points, puis plafonds pour les problèmes qui empêchent d'avoir des clients. */
   const points: FactPoint[] = pts.map((x) => ({ title: x.label, text: '', proof: '', ...x }));
   const total = points.reduce((s, x) => s + x.weight, 0);
@@ -263,13 +310,24 @@ export function buildFactReport(r: AuditResult, speed: Speed | null): { report: 
   if (is('secure')) global = Math.min(global, 8);
   if (is('mobile')) global = Math.min(global, 10);
   if (is('unfinished')) global = Math.min(global, 11);
-  if (bads >= 3) global = Math.min(global, 12);
-  if (bads >= 1) global = Math.min(global, 15.5);
+  /* Un site que ses clients ne trouvent pas, ou qui ne leur donne aucune raison de faire confiance, ne peut pas être « bon ». */
+  /* Introuvable sur « métier + ville » : 10 au plus, moins un demi-point par autre problème grave (deux sites introuvables ne se valent pas). */
+  if (is('serp')) global = Math.min(global, Math.max(4, 10 - 0.5 * (bads - 1)));
+  if (is('serp', 'warn')) global = Math.min(global, 12);
+  if (is('phone') && is('contact')) global = Math.min(global, 10);
+  if (is('proof')) global = Math.min(global, 12);
+  const flaws = points.filter((x) => x.status !== 'ok').length;
+  if (bads >= 5) global = Math.min(global, 8);
+  if (bads >= 3) global = Math.min(global, 11);
+  if (bads >= 2) global = Math.min(global, 13);
+  if (bads >= 1) global = Math.min(global, 14);
+  /* 15 et plus : réservé aux sites sans problème grave et avec très peu de défauts. */
+  if (flaws >= 4) global = Math.min(global, 14.5);
 
   /* Les 3 problèmes mis en avant : les graves d'abord, puis les plus coûteux en clients. */
   const issues = points.filter((x) => x.status !== 'ok').sort((a, b) => (b.status === 'bad' ? 1000 : 0) + b.rank - ((a.status === 'bad' ? 1000 : 0) + a.rank));
   const top = issues.slice(0, 3);
-  const PREF = ['secure', 'speed', 'mobile', 'google-ok', 'legal', 'phone', 'contact', 'cta', 'title', 'h1', 'size', 'sitemap'];
+  const PREF = ['serp', 'secure', 'speed', 'mobile', 'google-ok', 'legal', 'phone', 'contact', 'cta', 'title', 'h1', 'size', 'sitemap'];
   const strengths = PREF.map((id) => points.find((x) => x.id === id && x.status === 'ok')).filter((x): x is FactPoint => !!x?.strength).slice(0, 3).map((x) => x.strength!);
   const heavy = points.some((x) => x.status === 'bad' && x.heavy);
   const n = top.length;

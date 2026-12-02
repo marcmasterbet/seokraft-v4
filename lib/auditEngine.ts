@@ -7,6 +7,7 @@ import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import type { AuditResult, Bulletin, Check, Speed } from '../components/auditTypes';
 import { buildFactReport } from '../components/factAudit';
+import { serpCheck } from './auditSerp';
 
 /* Moteur d'audit partagé : outil privé (/outil-audit) et demandes publiques (/audit-gratuit). Code serveur uniquement. */
 const UA = 'Mozilla/5.0 (compatible; SEOKRAFT-Audit/1.0; +https://www.seokraft.fr)';
@@ -909,10 +910,13 @@ export async function loadBulletin(id: string): Promise<Bulletin | null> {
 /* ===================== Audit par les faits (sans IA) ===================== */
 /* Lecture du site et mesure Google en parallèle, puis note calculée sur les points vérifiés. Environ une minute. */
 export type FactRun = { bulletin: Bulletin; speedError: boolean };
-export async function createFactAudit(url: string): Promise<FactRun> {
+export async function createFactAudit(url: string, search = ''): Promise<FactRun> {
   const raw = url.trim().slice(0, 300);
   const start = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
   const [result, speed] = await Promise.all([runAudit(raw), pageSpeedServer(start, 'mobile')]);
+  /* Recherche Google « métier + ville » : le site apparaît-il vraiment ? (si la clé SERPER_API_KEY est en place) */
+  const serp = await serpCheck(result, search);
+  if (serp) result.checks.push(serp);
   const { report, global } = buildFactReport(result, speed);
   const b: Bulletin = {
     id: randomBytes(12).toString('hex'), version: 2, url: result.url, host: result.host, createdAt: new Date().toISOString(),

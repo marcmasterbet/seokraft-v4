@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { ArrowRight, ArrowUpRight, Check, Smartphone, Search, Phone, ShieldCheck, Mail, Plus } from 'lucide-react';
 import { trackSeokraftConversion } from './AnalyticsConsent';
 import Score20 from './Score20';
+import { SAMPLE_BULLETIN } from './sampleBulletin';
 
 /* Landing page « Votre site sur 20 » : un seul objectif, demander son audit gratuit. */
 /* Étapes affichées après la demande : l'audit est lancé et relu par Marc, puis envoyé sous 24 h. */
@@ -117,7 +118,7 @@ export default function AuditLanding() {
           <span className="lp-stamp">Exemple fictif</span>
           <span className="lp-kicker">AUDIT DU SITE</span>
           <p className="lp-sample-host">menuiserie-exemple.fr</p>
-          <div className="lp-sample-score"><Score20 value="12" size="small" /><p>Une partie des clients lui échappe</p></div>
+          <div className="lp-sample-score"><Score20 value={String(SAMPLE_BULLETIN.global).replace('.', ',')} size="small" /><p>Une partie des clients lui échappe</p></div>
           <ol>
             <li><strong>Sa ville n’apparaît pas là où Google regarde.</strong><em>Il passe derrière ses concurrents.</em></li>
             <li><strong>Le site met plus de 7 secondes à s’afficher sur téléphone.</strong><em>Beaucoup de visiteurs partent avant.</em></li>
