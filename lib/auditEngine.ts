@@ -579,6 +579,27 @@ function analyse(page: Page, $: CheerioAPI, extra: Extra, subs: SubPage[] = []):
       : 'Aucune preuve de sérieux repérée (avis, réalisations, années d’expérience, labels, garanties).',
     advice: proofOther ? 'Rien à faire.' : reviews ? 'Compléter vos avis par des preuves concrètes : réalisations en photo, années d’expérience, labels ou garanties.' : 'Montrer vos réalisations, vos années d’expérience, vos labels ou garanties : ce sont des raisons concrètes de vous faire confiance.' });
 
+  /* Réponses aux questions qu'un client se pose avant d'appeler : prix, délais, zone, garanties, questions fréquentes. */
+  const answers: [string, boolean][] = [
+    ['prix ou tarifs', /\b(tarifs?|prix|à partir de|devis gratuit)\b|\d\s?€/i.test(siteBody)],
+    ['délais', /\b(d[ée]lais?|sous \d+ ?(h|heures|jours)|intervention rapide|en \d+ (jours|semaines)|24 ?h)/i.test(siteBody)],
+    ['zone desservie', /zone d.intervention|secteur d.intervention|nous intervenons|j.interviens|interviens? (à|sur|dans)|communes? desservies?|déplace/i.test(siteBody)],
+    ['garanties', /\bgarantie|assurance d[ée]cennale|satisfait ou rembours|certifi|\brge\b|qualibat/i.test(siteBody)],
+    ['questions fréquentes', /questions? fr[ée]quentes?|\bfaq\b|foire aux questions/i.test(siteBody) || siteHrefs.some((h) => /faq|questions/i.test(h))],
+  ];
+  const answered = answers.filter(([, ok]) => ok).map(([n]) => n);
+  add({ id: 'objections', cat: 'contact', label: 'Réponses aux questions du client',
+    status: answered.length >= 3 ? 'ok' : answered.length >= 1 ? 'warn' : 'bad',
+    detail: answered.length ? `Abordé sur le site : ${listFr(answered)}. Non trouvé : ${listFr(answers.filter(([, ok]) => !ok).map(([n]) => n)) || 'rien'}.` : 'Ni prix, ni délais, ni zone desservie, ni garanties, ni questions fréquentes repérés sur les pages lues.',
+    advice: answered.length >= 3 ? 'Rien à faire.' : 'Répondre sur le site aux questions qui reviennent avant chaque appel : prix ou fourchette, délais, communes desservies, garanties.' });
+
+  /* Lien vers la fiche Google (carte, avis) : un signal simple de référencement local. */
+  const frames = all.flatMap((d) => d('iframe[src]').map((_, f) => d(f).attr('src') || '').get());
+  const gmb = [...siteHrefs, ...frames].some((h) => /google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps|g\.page|business\.google|maps\.google|g\.co\/kgs/i.test(h));
+  add({ id: 'gmb', cat: 'google', label: 'Lien vers la fiche Google',
+    status: gmb ? 'ok' : 'warn', detail: gmb ? 'Le site renvoie vers Google Maps ou vers une fiche Google.' : 'Aucun lien vers Google Maps ou une fiche Google trouvé sur les pages lues.',
+    advice: gmb ? 'Rien à faire.' : 'Relier le site et la fiche Google (lien, carte, avis) : les deux se renforcent pour les recherches locales.' });
+
   const emails = [...new Set([...siteHrefs.filter((h) => h.startsWith('mailto:')).map((h) => h.slice(7).split('?')[0]), ...(siteBody.match(/[\w.+-]+@[\w-]+\.[\w.]+/g) || [])].map((e) => e.toLowerCase()))];
   const freeMail = emails.filter((e) => /@(gmail|hotmail|yahoo|orange|wanadoo|free|sfr|laposte|outlook|live|aol|icloud|neuf|bbox|gmx)\./i.test(e));
   if (emails.length) add({ id: 'email-pro', cat: 'contact', label: 'Adresse e-mail professionnelle',
@@ -881,11 +902,11 @@ export async function pageSpeedServer(url: string, strategy: 'mobile' | 'desktop
 const LOCAL_DIR = path.join(process.cwd(), '.data', 'bulletins');
 export const validId = (id: string) => /^[a-f0-9]{24}$/.test(id);
 
-export async function saveBulletin(b: Bulletin) {
+export async function saveBulletin(b: Bulletin, overwrite = false) {
   const body = JSON.stringify(b);
   if (process.env.BLOB_READ_WRITE_TOKEN) {
     const { put } = await import('@vercel/blob');
-    await put(`bulletins/${b.id}.json`, body, { access: 'public', addRandomSuffix: false, contentType: 'application/json' });
+    await put(`bulletins/${b.id}.json`, body, { access: 'public', addRandomSuffix: false, allowOverwrite: overwrite, contentType: 'application/json' });
     return;
   }
   await fs.mkdir(LOCAL_DIR, { recursive: true });

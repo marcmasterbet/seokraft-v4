@@ -18,6 +18,12 @@ const result: AuditResult = {
     c('phone', 'warn', 'Un numéro est affiché, mais pas cliquable.'),
     c('form', 'ok', 'Un formulaire de contact est disponible.'),
     c('cta', 'ok', 'Un bouton invite à agir dès le haut de la page.'),
+    c('reviews', 'bad', 'Aucun avis client sur les pages lues.'),
+    c('proof', 'ok', 'Le site montre des preuves de sérieux (réalisations, expérience, labels…).'),
+    c('photos', 'ok', '9 image(s) sur la page d’accueil.'),
+    c('objections', 'warn', 'Abordé sur le site : zone desservie et garanties. Non trouvé : prix ou tarifs, délais et questions fréquentes.'),
+    c('gmb', 'warn', 'Aucun lien vers Google Maps ou une fiche Google trouvé sur les pages lues.'),
+    c('email-pro', 'ok', 'L’adresse e-mail utilise le nom du site.'),
   ],
   facts: { leftovers: [], deadCtas: [], legalDeadUrl: '', broken: [] },
 };

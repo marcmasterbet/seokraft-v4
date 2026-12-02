@@ -12,11 +12,19 @@ export type FactPoint = {
   proof: string;      // preuve vérifiable
   strength?: string;  // phrase positive quand le point est bon
   heavy?: boolean;    // corriger demande de reprendre le site en profondeur
+  part?: Part;        // SEO, copywriting ou technique (absent sur les audits d'avant le 02/12/2026)
   rank: number;       // importance commerciale (plus haut = plus grave)
   weight: number;     // poids dans la note
 };
+export type Part = 'seo' | 'copy' | 'tech';
+export const PART_LABEL: Record<Part, string> = { seo: 'SEO', copy: 'Copywriting', tech: 'Technique' };
+export const PART_HINT: Record<Part, string> = { seo: 'Vos clients vous trouvent-ils ?', copy: 'Votre site donne-t-il envie d’appeler ?', tech: 'Votre site tient-il la route ?' };
+/* Jugements de Marc à la relecture (ce qu'un programme ne sait pas évaluer). */
+export type Judgments = { promesse?: 'ok' | 'bad'; client?: 'ok' | 'bad'; objections?: 'ok' | 'bad' };
 export type FactReport = {
   format: 'faits-1';
+  notes?: Record<Part, number>;   // les trois notes sur 20
+  judged?: Judgments;
   points: FactPoint[];
   problems: string[];       // les 3 points mis en avant (ids)
   strengths: string[];      // phrases « ce qui va déjà bien »
@@ -30,9 +38,17 @@ const SCORE: Record<Status, number> = { ok: 1, warn: 0.4, bad: 0 };
 const half = (n: number) => Math.round(n * 2) / 2;
 const q = (s: string) => `« ${s} »`;
 
+/* Dans quelle partie compte chaque point. */
+const PART: Record<string, Part> = {
+  'google-ok': 'seo', serp: 'seo', 'serp-young': 'seo', title: 'seo', city: 'seo', h1: 'seo', description: 'seo', pages: 'seo', size: 'seo', sitemap: 'seo', gmb: 'seo',
+  unfinished: 'copy', words: 'copy', proof: 'copy', reviews: 'copy', photos: 'copy', cta: 'copy', objections: 'copy', promesse: 'copy', client: 'copy',
+  secure: 'tech', mobile: 'tech', speed: 'tech', broken: 'tech', legal: 'tech', privacy: 'tech', phone: 'tech', contact: 'tech', email: 'tech',
+};
+const WEIGHT_PART: Record<Part, number> = { seo: 0.5, copy: 0.3, tech: 0.2 };
+
 type Draft = Omit<FactPoint, 'title' | 'text' | 'proof'> & Partial<Pick<FactPoint, 'title' | 'text' | 'proof'>>;
 
-export function buildFactReport(r: AuditResult, speed: Speed | null): { report: FactReport; global: number } {
+export function buildFactReport(r: AuditResult, speed: Speed | null, judged: Judgments = {}): { report: FactReport; global: number } {
   const ck = (id: string): Check | undefined => r.checks.find((c) => c.id === id);
   const f0 = r.facts ?? { leftovers: [], deadCtas: [], legalDeadUrl: '', broken: [] };
   /* Un même problème n'est compté qu'une fois : le lien de mentions légales cassé reste dans « Mentions légales ». */
@@ -306,34 +322,98 @@ export function buildFactReport(r: AuditResult, speed: Speed | null): { report: 
     text: 'Une adresse personnelle (Gmail, Orange…) fait moins professionnel qu’une adresse à votre nom, et vos réponses finissent plus souvent dans les courriers indésirables de vos clients.',
     proof: em.detail });
 
-  /* Note : moyenne pondérée des points, puis plafonds pour les problèmes qui empêchent d'avoir des clients. */
-  const points: FactPoint[] = pts.map((x) => ({ title: x.label, text: '', proof: '', ...x }));
-  const total = points.reduce((s, x) => s + x.weight, 0);
-  let global = total ? half((20 * points.reduce((s, x) => s + x.weight * SCORE[x.status], 0)) / total) : 0;
+  /* 24. Lien vers la fiche Google */
+  const gm = ck('gmb');
+  if (gm) add({ id: 'gmb', label: 'Lien vers votre fiche Google', status: gm.status === 'ok' ? 'ok' : 'warn', rank: 36, weight: 1,
+    title: 'Votre site ne renvoie pas vers votre fiche Google',
+    text: 'Votre fiche Google (celle qui s’affiche sur la carte, avec vos avis) et votre site se renforcent l’un l’autre. Aucun lien ne les relie : vous vous privez d’un signal simple pour les recherches locales, et vos visiteurs ne voient pas vos avis Google.',
+    proof: gm.detail,
+    strength: 'Il renvoie vers votre fiche Google.' });
+
+  /* 25. Réponses aux questions du client (mesuré ; le jugement de Marc, s'il existe, remplace la mesure) */
+  const ob = ck('objections');
+  if (ob) add({ id: 'objections', label: 'Réponses aux questions du client', status: ob.status, rank: ob.status === 'bad' ? 74 : 44, weight: 2,
+    title: ob.status === 'bad' ? 'Votre site ne répond pas aux questions qu’un client se pose avant d’appeler' : 'Votre site répond à peu de questions qu’un client se pose avant d’appeler',
+    text: 'Combien ça coûte, sous quel délai, dans quelles communes, avec quelle garantie : un client veut ces réponses avant de décrocher son téléphone. Quand il ne les trouve pas, il appelle dans le doute celui qui les affiche.',
+    proof: ob.detail,
+    strength: 'Il répond aux questions qu’un client se pose avant d’appeler.' });
+
+  return finish(pts.map((x) => ({ title: x.label, text: '', proof: '', ...x })), judged);
+}
+
+/* Points jugés par Marc à la relecture : ils s'ajoutent aux points mesurés (ou remplacent « objections »). */
+const JUDGED: Record<keyof Judgments, Omit<FactPoint, 'status'>> = {
+  promesse: { id: 'promesse', label: 'Promesse claire dès l’arrivée', rank: 87, weight: 3,
+    title: 'En arrivant sur votre site, on ne comprend pas tout de suite ce que vous proposez',
+    text: 'Un visiteur décide en quelques secondes s’il reste. En haut de votre page d’accueil, rien ne lui dit clairement ce que vous faites, pour qui et où : il ne cherche pas, il repart.',
+    proof: 'Constaté à la lecture du haut de votre page d’accueil.',
+    strength: 'On comprend tout de suite ce que vous proposez.' },
+  client: { id: 'client', label: 'Textes tournés vers le client', rank: 73, weight: 2,
+    title: 'Vos textes parlent de vous, pas de votre client',
+    text: 'Un client ne cherche pas une entreprise : il cherche une solution à son problème. Vos textes décrivent surtout votre société. Il ne s’y reconnaît pas, et ne voit pas ce qu’il y gagne.',
+    proof: 'Constaté à la lecture des textes de votre site.',
+    strength: 'Ses textes parlent des besoins de vos clients.' },
+  objections: { id: 'objections', label: 'Réponses aux questions du client', rank: 74, weight: 2,
+    title: 'Votre site ne répond pas aux questions qu’un client se pose avant d’appeler',
+    text: 'Combien ça coûte, sous quel délai, dans quelles communes, avec quelle garantie : un client veut ces réponses avant de décrocher son téléphone. Quand il ne les trouve pas, il appelle dans le doute celui qui les affiche.',
+    proof: 'Constaté à la lecture des textes de votre site.',
+    strength: 'Il répond aux questions qu’un client se pose avant d’appeler.' },
+};
+
+/* Rejoue le calcul d'un audit existant avec les jugements de Marc (les points mesurés ne changent pas). */
+export function rejudge(rep: FactReport, judged: Judgments): { report: FactReport; global: number } {
+  /* Un jugement « objections » déjà donné reste en place tant qu'il n'est pas remplacé (la mesure d'origine n'est plus dans le bulletin). */
+  const j: Judgments = { ...judged, objections: judged.objections ?? rep.judged?.objections };
+  return finish(rep.points.filter((p) => p.id !== 'promesse' && p.id !== 'client'), j);
+}
+
+const noteOf = (list: FactPoint[]) => { const t = list.reduce((x, p) => x + p.weight, 0); return t ? (20 * list.reduce((x, p) => x + p.weight * SCORE[p.status], 0)) / t : 20; };
+
+/* Trois notes sur 20 (SEO, copywriting, technique), puis la note globale : SEO 50 %, copywriting 30 %, technique 20 %.
+   Les plafonds traduisent une idée simple : un site que ses clients ne trouvent pas ne peut pas être « bon ». */
+function finish(measured: FactPoint[], judged: Judgments): { report: FactReport; global: number } {
+  let points: FactPoint[] = measured.map((p) => ({ ...p, part: p.part ?? PART[p.id] ?? 'tech' }));
+  for (const k of ['promesse', 'client', 'objections'] as const) {
+    const v = judged[k]; if (!v) continue;
+    points = points.filter((p) => p.id !== k);
+    points.push({ ...JUDGED[k], status: v, part: 'copy' });
+  }
   const is = (id: string, st: Status = 'bad') => points.some((x) => x.id === id && x.status === st);
+  const of = (part: Part) => points.filter((x) => x.part === part);
+  const badsIn = (part: Part) => of(part).filter((x) => x.status === 'bad').length;
   const bads = points.filter((x) => x.status === 'bad').length;
+  const flaws = points.filter((x) => x.status !== 'ok').length;
+
+  let seo = noteOf(of('seo')); let copy = noteOf(of('copy')); let tech = noteOf(of('tech'));
+  if (is('google-ok')) seo = Math.min(seo, 3);
+  if (is('serp')) seo = Math.min(seo, Math.max(3, 7 - 0.5 * (badsIn('seo') - 1)));   // introuvable sur « métier + ville »
+  if (is('serp', 'warn')) seo = Math.min(seo, 9);                                       // deuxième page ou plus loin
+  if (is('proof')) copy = Math.min(copy, 9);                                            // aucune preuve de sérieux
+  if (is('unfinished')) copy = Math.min(copy, 8);
+  if (is('promesse')) copy = Math.min(copy, 10);
+  if (is('secure')) tech = Math.min(tech, 6);
+  if (is('mobile')) tech = Math.min(tech, 8);
+  if (is('phone') && is('contact')) tech = Math.min(tech, 8);
+  const notes = { seo: half(seo), copy: half(copy), tech: half(tech) };
+
+  let global = half(notes.seo * WEIGHT_PART.seo + notes.copy * WEIGHT_PART.copy + notes.tech * WEIGHT_PART.tech);
+  global = Math.min(global, notes.seo + 3);                 // la note globale ne dépasse jamais la note SEO de plus de 3 points
   if (is('google-ok')) global = Math.min(global, 6);
   if (is('secure')) global = Math.min(global, 8);
   if (is('mobile')) global = Math.min(global, 10);
   if (is('unfinished')) global = Math.min(global, 11);
-  /* Un site que ses clients ne trouvent pas, ou qui ne leur donne aucune raison de faire confiance, ne peut pas être « bon ». */
-  /* Introuvable sur « métier + ville » : 10 au plus, moins un demi-point par autre problème grave (deux sites introuvables ne se valent pas). */
-  if (is('serp')) global = Math.min(global, Math.max(4, 10 - 0.5 * (bads - 1)));
-  if (is('serp', 'warn')) global = Math.min(global, 12);
   if (is('phone') && is('contact')) global = Math.min(global, 10);
   if (is('proof')) global = Math.min(global, 12);
-  const flaws = points.filter((x) => x.status !== 'ok').length;
   if (bads >= 5) global = Math.min(global, 8);
   if (bads >= 3) global = Math.min(global, 11);
   if (bads >= 2) global = Math.min(global, 13);
   if (bads >= 1) global = Math.min(global, 14);
-  /* 15 et plus : réservé aux sites sans problème grave et avec très peu de défauts. */
-  if (flaws >= 4) global = Math.min(global, 14.5);
+  if (flaws >= 4) global = Math.min(global, 14.5);          // 15 et plus : réservé aux sites presque sans défaut
 
   /* Les 3 problèmes mis en avant : les graves d'abord, puis les plus coûteux en clients. */
   const issues = points.filter((x) => x.status !== 'ok').sort((a, b) => (b.status === 'bad' ? 1000 : 0) + b.rank - ((a.status === 'bad' ? 1000 : 0) + a.rank));
   const top = issues.slice(0, 3);
-  const PREF = ['serp', 'secure', 'speed', 'mobile', 'google-ok', 'legal', 'phone', 'contact', 'cta', 'title', 'h1', 'size', 'sitemap'];
+  const PREF = ['serp', 'secure', 'speed', 'mobile', 'google-ok', 'promesse', 'proof', 'legal', 'phone', 'contact', 'cta', 'title', 'h1', 'size', 'sitemap'];
   const strengths = PREF.map((id) => points.find((x) => x.id === id && x.status === 'ok')).filter((x): x is FactPoint => !!x?.strength).slice(0, 3).map((x) => x.strength!);
   const heavy = points.some((x) => x.status === 'bad' && x.heavy);
   const n = top.length;
@@ -346,7 +426,8 @@ export function buildFactReport(r: AuditResult, speed: Speed | null): { report: 
     : heavy ? `La cause tient en ${n} point${n > 1 ? 's' : ''} principa${n > 1 ? 'ux' : 'l'}, et votre site demande à être repris en profondeur.`
     : `La cause tient en ${n} point${n > 1 ? 's' : ''}. Et ${n > 1 ? 'aucun ne demande' : 'il ne demande pas'} de refaire votre site.`;
   const baseLine = !strengths.length ? '' : !n ? '' : heavy ? 'Ce sont des acquis sur lesquels construire la suite.' : 'Vous partez donc avec une longueur d’avance : pas besoin de tout refaire, quelques corrections ciblées suffisent.';
-  return { global, report: { format: 'faits-1', points, problems: top.map((x) => x.id), strengths, verdictTitle, verdictSub, baseLine } };
+  const kept = Object.fromEntries(Object.entries(judged).filter(([, v]) => v)) as Judgments;
+  return { global, report: { format: 'faits-1', notes, ...(Object.keys(kept).length ? { judged: kept } : {}), points, problems: top.map((x) => x.id), strengths, verdictTitle, verdictSub, baseLine } };
 }
 
 /* Phrase « Un point m’a frappé : … » du mail de prospection. */
