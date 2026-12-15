@@ -3,7 +3,7 @@ import BlogArticle from '../../../components/BlogArticle';
 
 const title = 'Référencement local : comment être trouvé par les clients de votre ville ?';
 const seoTitle = 'Référencement local à Strasbourg : le guide pour les entreprises';
-const description = 'Fiche Google, pages par ville, avis, coordonnées identiques partout : les actions concrètes pour apparaître quand on cherche votre métier à Strasbourg ou en Alsace.';
+const description = 'Pages par ville, avis, coordonnées identiques partout : les actions concrètes pour être trouvé quand on cherche votre métier à Strasbourg.';
 
 export const metadata: Metadata = { title: `${seoTitle} | SEOKRAFT`, description, alternates: { canonical: '/blog/referencement-local-strasbourg' }, robots: { index: true, follow: true }, openGraph: { images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'SEOKRAFT, création de sites internet à Strasbourg' }], title, description, url: 'https://www.seokraft.fr/blog/referencement-local-strasbourg', type: 'article' } };
 

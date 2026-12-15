@@ -3,7 +3,7 @@ import BlogArticle from '../../../components/BlogArticle';
 
 const title = 'Wix ou site sur mesure : lequel choisir pour votre entreprise ?';
 const seoTitle = 'Wix ou site sur mesure : lequel choisir ?';
-const description = 'Wix, Squarespace ou site sur mesure ? Coûts sur plusieurs années, liberté, référencement, propriété du site : une comparaison honnête pour faire le bon choix.';
+const description = 'Wix, Squarespace ou site sur mesure ? Coûts sur plusieurs années, liberté, référencement et propriété du site : une comparaison honnête.';
 
 export const metadata: Metadata = { title: `${seoTitle} | SEOKRAFT`, description, alternates: { canonical: '/blog/wix-ou-site-sur-mesure' }, robots: { index: true, follow: true }, openGraph: { images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'SEOKRAFT, création de sites internet à Strasbourg' }], title, description, url: 'https://www.seokraft.fr/blog/wix-ou-site-sur-mesure', type: 'article' } };
 

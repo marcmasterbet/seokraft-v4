@@ -3,7 +3,7 @@ import BlogArticle from '../../../components/BlogArticle';
 
 const title = 'SEO vs GEO : quelles différences pour votre entreprise ?';
 const seoTitle = 'SEO vs GEO : quelles différences ?';
-const description = 'SEO et GEO : objectifs, signaux, indicateurs et délais comparés. Les priorités pour une TPE ou un indépendant qui veut être trouvé sur Google et les IA.';
+const description = 'SEO et GEO comparés : objectifs, signaux, indicateurs et délais. Les priorités d’une TPE qui veut être trouvée sur Google et dans les IA.';
 
 export const metadata: Metadata = { title: `${seoTitle} | SEOKRAFT`, description, alternates: { canonical: '/blog/seo-vs-geo' }, robots: { index: true, follow: true }, openGraph: { images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'SEOKRAFT, création de sites internet à Strasbourg' }], title, description, url: 'https://www.seokraft.fr/blog/seo-vs-geo', type: 'article' } };
 

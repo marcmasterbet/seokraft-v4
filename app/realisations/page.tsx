@@ -4,7 +4,7 @@ import SiteFooter from '../../components/SiteFooter';
 import { WorkSection } from '../../components/Home';
 import Pg from '../../components/Pg';
 
-const description = 'Les sites réalisés par SEOKRAFT, développeur web à Strasbourg : LOCADIRECT, L’AME AGIT Ô CORPS, CINDY MAWART, REMUS SYSTEMS et JEFF BOND. Le besoin, la réalisation et les points clés de chaque projet.';
+const description = 'Les sites réalisés par SEOKRAFT à Strasbourg : LOCADIRECT, REMUS SYSTEMS, Jeff Bond et d’autres. Le besoin, la solution et les points clés.';
 export const metadata: Metadata = {
  title: 'Réalisations : sites internet sur mesure | SEOKRAFT',
  description,

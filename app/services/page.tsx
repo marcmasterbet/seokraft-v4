@@ -4,7 +4,7 @@ import SiteHeader from '../../components/SiteHeader';
 import SiteFooter from '../../components/SiteFooter';
 import Pg from '../../components/Pg';
 
-const description = 'Les services de SEOKRAFT à Strasbourg : création de site internet, refonte de site et référencement local. Textes et SEO inclus, tarif annoncé avant de commencer.';
+const description = 'Création de site internet, refonte et référencement local à Strasbourg avec SEOKRAFT. Textes et SEO inclus, tarif annoncé avant de commencer.';
 export const metadata: Metadata = {
  title: 'Services : création, refonte et référencement de site internet | SEOKRAFT',
  description,

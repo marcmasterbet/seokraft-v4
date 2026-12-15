@@ -1,0 +1,29 @@
+name: IndexNow
+
+# Prévient Bing (et les autres moteurs compatibles IndexNow) après chaque
+# mise en ligne réussie en production sur Vercel.
+on:
+  deployment_status:
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Envoyer les pages du sitemap à IndexNow
+        env:
+          HOST: www.seokraft.fr
+          KEY: 1e68ab88ae3dafd23b05ff9342ae275e
+        run: |
+          set -euo pipefail
+          urls=$(curl -fsSL "https://$HOST/sitemap.xml" | grep -oP '(?<=<loc>)[^<]+' | jq -R . | jq -s .)
+          echo "Pages envoyées : $(echo "$urls" | jq length)"
+          jq -n --arg host "$HOST" --arg key "$KEY" --argjson urls "$urls" \
+            '{host: $host, key: $key, keyLocation: ("https://" + $host + "/" + $key + ".txt"), urlList: $urls}' \
+            > payload.json
+          status=$(curl -s -o response.txt -w '%{http_code}' -X POST "https://api.indexnow.org/indexnow" \
+            -H 'Content-Type: application/json; charset=utf-8' --data @payload.json)
+          echo "Réponse IndexNow : $status"
+          cat response.txt || true
+          case "$status" in 200|202) ;; *) exit 1 ;; esac
