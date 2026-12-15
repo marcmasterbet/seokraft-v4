@@ -6,6 +6,8 @@
 export type ArticleSummary = { slug: string; tag: string; title: string; text: string; cat: 'site' | 'seo' };
 
 export const articles: ArticleSummary[] = [
+ { slug: 'visibilite-bing-copilot', tag: 'Bing · Copilot · GEO', title: 'Bing et Copilot : pourquoi votre site doit aussi y être visible', text: 'Copilot s’appuie sur l’index de Bing : inscrire votre site, vérifier son indexation, activer IndexNow et suivre vos citations IA.', cat: 'seo' },
+ { slug: 'emails-site-indesirables', tag: 'E-mails · Formulaire', title: 'Pourquoi les e-mails de votre site arrivent-ils dans les indésirables ?', text: 'Demandes de devis perdues : SPF, DKIM et DMARC expliqués simplement, et comment vérifier votre domaine en 5 minutes.', cat: 'site' },
  { slug: 'site-invisible-google', tag: 'Google · Référencement', title: 'Pourquoi mon site n’apparaît pas sur Google ?', text: 'Les 9 causes les plus fréquentes, comment les vérifier vous-même en quelques minutes, et quoi corriger en premier.', cat: 'seo' },
  { slug: 'referencement-local-strasbourg', tag: 'SEO local · Strasbourg', title: 'Référencement local : comment être trouvé par les clients de votre ville ?', text: 'Fiche Google, pages par service, coordonnées identiques, avis : les actions concrètes pour apparaître à Strasbourg et en Alsace.', cat: 'seo' },
  { slug: 'choisir-createur-site-internet-strasbourg', tag: 'Strasbourg · Choisir son prestataire', title: 'Comment choisir son créateur de site internet à Strasbourg ?', text: 'Freelance ou agence, réalisations, avis, devis, propriété du site : les critères et les questions à poser avant de vous engager.', cat: 'site' },

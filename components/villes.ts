@@ -23,7 +23,7 @@ export const villes: Ville[] = [
   nom: 'Fegersheim',
   a: 'à Fegersheim',
   trajet: 'sur place',
-  description: 'Création de site internet à Fegersheim et Ohnheim par un créateur installé dans la commune : site vitrine sur mesure, textes et référencement Google inclus.',
+  description: 'Création de site internet à Fegersheim et Ohnheim par un créateur installé dans la commune : site sur mesure, textes et référencement inclus.',
   intro: 'SEOKRAFT est installé à Fegersheim, rue de la Vieille Ill. Si votre entreprise est à Fegersheim, à Ohnheim ou dans les villages voisins, on peut se voir en vrai, chez vous ou autour d’un café, pour parler de votre site.',
   contexte: 'Entre Strasbourg et Erstein, Fegersheim compte de nombreux artisans, commerces et indépendants qui travaillent surtout avec une clientèle locale. Pour eux, l’enjeu n’est pas d’être vu partout en France, mais d’apparaître quand un habitant du secteur cherche leur métier sur Google. C’est exactement ce sur quoi je construis chaque site : une page claire par service, le nom de votre commune là où Google le lit, et un moyen de vous contacter en un geste depuis un téléphone.',
   publics: [
@@ -38,7 +38,7 @@ export const villes: Ville[] = [
   nom: 'Illkirch-Graffenstaden',
   a: 'à Illkirch-Graffenstaden',
   trajet: 'à une dizaine de minutes',
-  description: 'Création de site internet à Illkirch-Graffenstaden pour TPE, indépendants et entreprises du Parc d’innovation : site sur mesure, textes et SEO inclus.',
+  description: 'Création de site internet à Illkirch-Graffenstaden pour TPE, indépendants et entreprises du Parc d’innovation : sur mesure, SEO inclus.',
   intro: 'Je suis basé à Fegersheim, à une dizaine de minutes d’Illkirch-Graffenstaden. Je crée des sites internet pour les entreprises, les indépendants et les associations de la commune, avec un seul interlocuteur du premier rendez-vous à la mise en ligne.',
   contexte: 'Illkirch-Graffenstaden réunit des profils très différents : commerces et artisans du centre et de Graffenstaden, et entreprises de services ou de technologie autour du Parc d’innovation. Les uns ont besoin d’être trouvés par les habitants du sud de l’Eurométropole, les autres de rassurer des clients professionnels qui comparent plusieurs prestataires. Dans les deux cas, le site doit dire en quelques secondes ce que vous faites, pour qui, et comment vous joindre.',
   publics: [
@@ -53,7 +53,7 @@ export const villes: Ville[] = [
   nom: 'Erstein',
   a: 'à Erstein',
   trajet: 'à environ un quart d’heure',
-  description: 'Création de site internet à Erstein et dans le Ried : site vitrine sur mesure pour artisans, commerces et indépendants, textes et référencement Google inclus.',
+  description: 'Création de site internet à Erstein et dans le Ried pour artisans, commerces et indépendants : site sur mesure, textes et SEO inclus.',
   intro: 'Depuis Fegersheim, je suis à environ un quart d’heure d’Erstein. J’accompagne les artisans, commerçants et indépendants d’Erstein et du Ried qui veulent un site professionnel, simple à comprendre et bien placé sur Google.',
   contexte: 'Autour d’Erstein, beaucoup d’entreprises vivent du bouche-à-oreille et n’ont jamais eu de site, ou un site fait il y a des années qui ne s’affiche pas bien sur téléphone. Or vos futurs clients, eux, vérifient sur Google avant d’appeler. Un site récent, rapide et qui cite les communes où vous intervenez (Erstein, Benfeld, Gerstheim…) vous fait apparaître au bon moment, face à des concurrents souvent moins bien présentés.',
   publics: [
@@ -68,7 +68,7 @@ export const villes: Ville[] = [
   nom: 'Obernai',
   a: 'à Obernai',
   trajet: 'à une vingtaine de minutes',
-  description: 'Création de site internet à Obernai pour gîtes, restaurants, viticulteurs, commerces et artisans : site sur mesure, textes et référencement Google inclus.',
+  description: 'Création de site internet à Obernai pour gîtes, restaurants, viticulteurs et artisans : site sur mesure, textes et SEO inclus.',
   intro: 'Basé à Fegersheim, à une vingtaine de minutes d’Obernai, je crée des sites internet pour les professionnels d’Obernai et du piémont des Vosges, avec des textes rédigés pour vos clients et pour Google.',
   contexte: 'Obernai attire toute l’année des visiteurs venus de France et d’ailleurs, sur la route des vins d’Alsace. Pour un gîte, un restaurant, un viticulteur ou une boutique, le site est souvent le premier contact avec un client qui ne connaît pas encore la ville. Il doit donner envie, rassurer et permettre de réserver ou d’appeler sans chercher, sur téléphone d’abord. Pour les artisans et les entreprises locales, l’enjeu est différent : être trouvé par les habitants d’Obernai, de Rosheim ou de Barr.',
   publics: [
@@ -83,7 +83,7 @@ export const villes: Ville[] = [
   nom: 'Molsheim',
   a: 'à Molsheim',
   trajet: 'à une vingtaine de minutes',
-  description: 'Création de site internet à Molsheim et à l’entrée de la vallée de la Bruche : site vitrine sur mesure, textes et référencement Google inclus.',
+  description: 'Création de site internet à Molsheim et dans la vallée de la Bruche : site vitrine sur mesure, textes et référencement Google inclus.',
   intro: 'Je suis installé à Fegersheim, à une vingtaine de minutes de Molsheim. Je réalise des sites internet pour les entreprises, artisans et commerçants de Molsheim, de Mutzig et de l’entrée de la vallée de la Bruche.',
   contexte: 'Molsheim est un bassin d’activité à part entière, avec ses industries, ses sous-traitants, ses artisans et ses commerces du centre historique. Beaucoup d’entreprises du secteur travaillent avec des clients qui les comparent en ligne avant de demander un devis. Un site qui présente clairement vos savoir-faire, vos réalisations et votre zone d’intervention vous permet d’être choisi plutôt que d’être simplement trouvé.',
   publics: [

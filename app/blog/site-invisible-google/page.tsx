@@ -3,7 +3,7 @@ import BlogArticle from '../../../components/BlogArticle';
 
 const title = 'Pourquoi mon site n’apparaît pas sur Google ?';
 const seoTitle = 'Site introuvable sur Google : 9 causes et solutions';
-const description = 'Votre site n’apparaît pas sur Google ? Les 9 causes les plus fréquentes, comment les vérifier vous-même en quelques minutes, et quoi corriger en premier.';
+const description = 'Votre site n’apparaît pas sur Google ? Les 9 causes les plus fréquentes, comment les vérifier en quelques minutes et quoi corriger d’abord.';
 
 export const metadata: Metadata = { title: `${seoTitle} | SEOKRAFT`, description, alternates: { canonical: '/blog/site-invisible-google' }, robots: { index: true, follow: true }, openGraph: { images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'SEOKRAFT, création de sites internet à Strasbourg' }], title, description, url: 'https://www.seokraft.fr/blog/site-invisible-google', type: 'article' } };
 

@@ -4,7 +4,7 @@ import SiteFooter from '../../components/SiteFooter';
 import { Contact } from '../../components/Home';
 import Pg from '../../components/Pg';
 
-const description = 'Parlez de votre projet de site internet à SEOKRAFT, développeur web à Strasbourg : formulaire de contact ou appel gratuit de 20 minutes. Réponse sous 24 h.';
+const description = 'Parlez de votre projet de site internet à SEOKRAFT, à Strasbourg : formulaire de contact ou appel gratuit de 20 minutes. Réponse sous 24 h.';
 export const metadata: Metadata = {
  title: 'Contact : parlons de votre projet web | SEOKRAFT',
  description,

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import BlogArticle from '../../../components/BlogArticle';
 
 const title = 'Combien coûte un site internet en 2026 ?';
-const description = 'Prix d’un site internet en 2026 : site fait soi-même, freelance ou agence, coûts annuels, ce qui fait varier le tarif et les pièges à éviter. Exemples concrets.';
+const description = 'Prix d’un site internet en 2026 : fait soi-même, freelance ou agence, coûts annuels, ce qui fait varier le tarif et les pièges à éviter.';
 
 export const metadata: Metadata = { title: `${title} | SEOKRAFT`, description, alternates: { canonical: '/blog/prix-site-internet' }, robots: { index: true, follow: true }, openGraph: { images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'SEOKRAFT, création de sites internet à Strasbourg' }], title, description, url: 'https://www.seokraft.fr/blog/prix-site-internet', type: 'article' } };
 
