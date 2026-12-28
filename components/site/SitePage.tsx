@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import meta from '../../content/site/meta.json';
 
-type PageMeta = { path: string | null; title: string; description: string; noindex: boolean; article: boolean; ld: unknown };
+type PageMeta = { path: string | null; title: string; description: string; noindex: boolean; article: boolean; ld: unknown; og?: { title?: string; description?: string; image?: string; alt?: string } };
 const M = meta as Record<string, PageMeta>;
 const BASE = 'https://www.seokraft.fr';
 
@@ -18,11 +18,12 @@ export function pageMetadata(id: string): Metadata {
       type: m.article ? 'article' : 'website',
       locale: 'fr_FR',
       siteName: 'SEOKRAFT',
-      title: m.title,
-      description: m.description,
+      title: m.og?.title ?? m.title,
+      description: m.og?.description ?? m.description,
       url,
-      images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'SEOKRAFT, création de sites internet à Strasbourg' }],
+      images: [{ url: m.og?.image ?? '/opengraph-image.jpg', width: 1200, height: 630, alt: m.og?.alt ?? 'SEOKRAFT, création de sites internet à Strasbourg' }],
     },
+    ...(m.og ? { twitter: { card: 'summary_large_image' as const, title: m.og.title ?? m.title, description: m.og.description ?? m.description, images: [m.og.image ?? '/opengraph-image.jpg'] } } : {}),
   };
 }
 

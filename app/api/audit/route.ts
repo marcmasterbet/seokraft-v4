@@ -76,6 +76,8 @@ export async function POST(request: Request) {
     const url = normaliseUrl(oneLine(clean(data.url, 300)));
     /* Origine de la demande (page d'audit LinkedIn), notée dans la fiche CRM. */
     const source = clean(data.source, 20) === 'linkedin' ? 'linkedin' : '';
+    /* Type de demande : audit Google (par défaut) ou audit de visibilité dans les IA (fait à la main par Marc). */
+    const kind = clean(data.type, 10) === 'ia' ? 'ia' : '';
 
     if (!emailPattern.test(email) || !name || !url) {
       return NextResponse.json({ error: 'Données invalides' }, { status: 400 });
@@ -92,6 +94,44 @@ export async function POST(request: Request) {
     if (!key || !to || !from) {
       console.error('Variables Resend manquantes');
       return NextResponse.json({ error: 'Service non configuré' }, { status: 503 });
+    }
+
+    /* Audit de visibilité dans les IA : rien d'automatique, Marc fait l'analyse à la main. Mêmes limites que l'audit Google (compteurs séparés). */
+    if (kind === 'ia') {
+      after(async () => {
+        const host = new URL(url).hostname.replace(/^www\./, '');
+        const quota = await checkAndRecordQuota(url, email, 'ia');
+        let subject = `SEOKRAFT — Audit IA : ${host}`;
+        let crmLink = '';
+        try {
+          const p = await upsertProspect({ email, website: url }, { source: 'audit', contactName: name, email, website: url, company: host }, (x) => {
+            advance(x, 'audit_demande');
+            x.history.push(event(`Demande d’audit de visibilité dans les IA reçue${quota.ok ? '' : ' · limite atteinte'}` + (source ? ' · venue de LinkedIn' : '')));
+          });
+          crmLink = `FICHE DANS LE CRM : https://www.seokraft.fr/crm?p=${p.id}\n\n`;
+        } catch (e) { console.error('CRM (audit IA)', e instanceof Error ? e.message : e); }
+        if (!quota.ok) subject += ' — limite atteinte';
+        const content = [
+          'NOUVELLE DEMANDE D’AUDIT DE VISIBILITÉ DANS LES IA (à livrer sous 3 jours ouvrés)',
+          '',
+          `Prénom : ${name}`,
+          `Email : ${email}`,
+          `Site à analyser : ${url}`,
+          source ? 'Origine : LinkedIn' : '',
+          '',
+          crmLink + (quota.ok
+            ? 'À faire : poser les 30 questions à ChatGPT, Gemini et Perplexity, puis vérifier ce que le site répond. Rien n’est parti au prospect.'
+            : `Limite atteinte : ${quota.reason} (protection contre les abus). À toi de voir si la demande est sérieuse.`),
+        ].filter((l, i, a) => l !== '' || a[i - 1] !== '').join('\n');
+        const res = await fetch('https://api.resend.com/emails', {
+          method: 'POST',
+          headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ from, to: [to], reply_to: email, subject, text: content }),
+          signal: AbortSignal.timeout(10000),
+        }).catch((e) => { console.error('Erreur Resend (audit IA)', e); return null; });
+        if (res && !res.ok) console.error('Erreur Resend (audit IA)', res.status, (await res.text().catch(() => '')).slice(0, 500));
+      });
+      return NextResponse.json({ ok: true });
     }
 
     /* Réponse immédiate au visiteur ; l'analyse se fait ensuite et le résultat part par e-mail à Marc. */

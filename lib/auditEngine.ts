@@ -980,11 +980,12 @@ async function addMark(prefix: string) {
 }
 
 export type QuotaResult = { ok: true } | { ok: false; reason: string };
-export async function checkAndRecordQuota(url: string, email: string): Promise<QuotaResult> {
+export async function checkAndRecordQuota(url: string, email: string, kind = ''): Promise<QuotaResult> {
   const day = new Date().toISOString().slice(0, 10);
-  const site = `quota/site/${fingerprint(siteKey(url))}/`;
-  const mail = `quota/mail/${fingerprint(email)}/`;
-  const daily = `quota/day/${day}/`;
+  const q = kind ? `quota-${kind}` : 'quota';
+  const site = `${q}/site/${fingerprint(siteKey(url))}/`;
+  const mail = `${q}/mail/${fingerprint(email)}/`;
+  const daily = `${q}/day/${day}/`;
   const max = Number(process.env.AUDIT_DAILY_MAX) || 20;
   try {
     const [s, m, d] = await Promise.all([countMarks(site), countMarks(mail), countMarks(daily)]);

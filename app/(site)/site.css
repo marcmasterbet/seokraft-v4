@@ -569,3 +569,12 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .a2-ok-new{margin-top:6px;background:none;border:0;color:#3f4632;text-decoration:underline;font:inherit;font-size:13px;cursor:pointer}
 #audit-gratuit .a2-f.is-sent .a2-s1,#audit-gratuit .a2-f.is-sent .a2-s2{display:none!important}
 #audit-visibilite .av-f.is-sent>:not(.av-ok){display:none!important}
+
+/* Page « Audit de votre visibilité dans les IA » et liens entre les deux audits */
+#audit-visibilite .av-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#audit-visibilite .av-2 .typ{display:block;margin-top:14px}#audit-visibilite .av-2 h3{margin:6px 0 8px}
+#audit-visibilite header.tete>p{max-width:760px;margin:14px auto 0}
+#audit-visibilite .av-note{margin-top:16px;font-size:14px;color:#596247}
+#audit-visibilite .av-x{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px 28px}
+#audit-visibilite .av-x h3{margin:6px 0 6px}#audit-visibilite .av-x p{margin:0;max-width:620px}#audit-visibilite .av-x .bt{flex:none}
+@media (max-width:760px){#audit-visibilite .av-2{grid-template-columns:1fr}#audit-visibilite .av-x{flex-direction:column;align-items:flex-start}}

@@ -2974,5 +2974,19 @@
     }
    ]
   }
+ },
+ "audit-visibilite-ia": {
+  "path": "/audit-visibilite-ia",
+  "title": "Audit de votre visibilité dans les IA – SEOKRAFT",
+  "description": "ChatGPT, Gemini et Perplexity citent-ils votre entreprise ? 30 questions de vos futurs clients, analysées à la main, et ce que votre site doit leur répondre.",
+  "noindex": true,
+  "article": false,
+  "ld": null,
+  "og": {
+   "title": "Audit de votre visibilité dans les IA",
+   "description": "30 questions de vos futurs clients posées à ChatGPT, Gemini et Perplexity. Êtes-vous cité, et que répond votre site ? Analyse faite à la main par SEOKRAFT.",
+   "image": "/og-audit-ia.jpg",
+   "alt": "Audit de votre visibilité dans les IA, par SEOKRAFT"
+  }
  }
 }

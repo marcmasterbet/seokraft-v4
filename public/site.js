@@ -57,8 +57,8 @@ document.querySelectorAll('form.ct-f').forEach(f=>{
 const audit=(f,okSel)=>{const ok=f.querySelector(okSel);let err=f.querySelector('.ct-err');
  if(!err){err=document.createElement('p');err.className='ct-err';err.setAttribute('role','alert');err.hidden=true;err.innerHTML='L’envoi n’a pas fonctionné. Réessayez, ou écrivez-moi à <a href="mailto:contact@seokraft.fr">contact@seokraft.fr</a>.';ok.after(err)}
  f.addEventListener('submit',e=>{e.preventDefault();if(!valid(f))return;ok.hidden=true;err.hidden=true;busy(f,true);
-  const src=/utm_source=linkedin/i.test(location.search)||location.pathname.indexOf('/audit-visibilite-google')===0?'linkedin':'';
-  post('/api/audit',{name:val(f,'prenom'),email:val(f,'email'),url:val(f,'site'),website:val(f,'website'),t:Date.now()-T0,source:src})
+  const src=/utm_source=linkedin/i.test(location.search)||/^\/audit-visibilite-(google|ia)/.test(location.pathname)?'linkedin':'';
+  post('/api/audit',{name:val(f,'prenom'),email:val(f,'email'),url:val(f,'site'),website:val(f,'website'),t:Date.now()-T0,source:src,type:val(f,'type')})
   .then(()=>{sent(f,ok);track('audit_request')}).catch(()=>{err.hidden=false}).finally(()=>busy(f,false))})};
 /* Après l'envoi : le formulaire disparaît et laisse place à une confirmation claire. */
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -66,7 +66,7 @@ const sent=(f,ok)=>{let host=val(f,'site');try{host=new URL(host).hostname.repla
  const mail=val(f,'email'),nm=val(f,'prenom');
  const et=f.querySelector('.a2-et');if(et)et.textContent='Demande envoyée';
  ok.innerHTML='<span class="a2-ok-ic" aria-hidden="true">✓</span><strong>C’est envoyé'+(nm?', '+esc(nm):'')+' !</strong>'
-  +'<span>J’analyse '+(host?'<b>'+esc(host)+'</b>':'votre site')+' et je vous envoie votre audit à <b>'+esc(mail)+'</b> sous 24 heures ouvrées.</span>'
+  +'<span>J’analyse '+(host?'<b>'+esc(host)+'</b>':'votre site')+' et je vous envoie votre audit à <b>'+esc(mail)+'</b> sous '+esc(f.dataset.delai||'24 heures ouvrées')+'.</span>'
   +'<span class="a2-ok-p">Pensez à regarder vos courriers indésirables si vous ne le voyez pas.</span>'
   +'<button type="button" class="a2-ok-new">Demander l’audit d’un autre site</button>';
  ok.hidden=false;f.classList.add('is-sent');
