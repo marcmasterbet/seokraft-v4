@@ -59,7 +59,21 @@ const audit=(f,okSel)=>{const ok=f.querySelector(okSel);let err=f.querySelector(
  f.addEventListener('submit',e=>{e.preventDefault();if(!valid(f))return;ok.hidden=true;err.hidden=true;busy(f,true);
   const src=/utm_source=linkedin/i.test(location.search)||location.pathname.indexOf('/audit-visibilite-google')===0?'linkedin':'';
   post('/api/audit',{name:val(f,'prenom'),email:val(f,'email'),url:val(f,'site'),website:val(f,'website'),t:Date.now()-T0,source:src})
-  .then(()=>{ok.hidden=false;track('audit_request')}).catch(()=>{err.hidden=false}).finally(()=>busy(f,false))})};
+  .then(()=>{sent(f,ok);track('audit_request')}).catch(()=>{err.hidden=false}).finally(()=>busy(f,false))})};
+/* Après l'envoi : le formulaire disparaît et laisse place à une confirmation claire. */
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sent=(f,ok)=>{let host=val(f,'site');try{host=new URL(host).hostname.replace(/^www\./,'')}catch(e){}
+ const mail=val(f,'email'),nm=val(f,'prenom');
+ const et=f.querySelector('.a2-et');if(et)et.textContent='Demande envoyée';
+ ok.innerHTML='<span class="a2-ok-ic" aria-hidden="true">✓</span><strong>C’est envoyé'+(nm?', '+esc(nm):'')+' !</strong>'
+  +'<span>J’analyse '+(host?'<b>'+esc(host)+'</b>':'votre site')+' et je vous envoie votre audit à <b>'+esc(mail)+'</b> sous 24 heures ouvrées.</span>'
+  +'<span class="a2-ok-p">Pensez à regarder vos courriers indésirables si vous ne le voyez pas.</span>'
+  +'<button type="button" class="a2-ok-new">Demander l’audit d’un autre site</button>';
+ ok.hidden=false;f.classList.add('is-sent');
+ ok.querySelector('.a2-ok-new').onclick=()=>{f.reset();f.classList.remove('is-sent');ok.hidden=true;
+  const s1=f.querySelector('.a2-s1'),s2=f.querySelector('.a2-s2');if(s1)s1.hidden=false;if(s2)s2.hidden=true;
+  if(et)et.textContent='Étape 1 sur 2 : votre site';const u=f.querySelector('input[name=site]');u&&u.focus()};
+ ok.focus&&ok.setAttribute('tabindex','-1');ok.focus&&ok.focus()};
 document.querySelectorAll('[data-a2]').forEach(f=>{const n=f.querySelector('[data-a2-next]'),s1=f.querySelector('.a2-s1'),s2=f.querySelector('.a2-s2'),et=f.querySelector('.a2-et'),u=f.querySelector('input[name=site]');
  if(n)n.onclick=()=>{fixSite(u);if(!u.value.trim()||!u.checkValidity()){u.focus();u.reportValidity&&u.reportValidity();return}s1.hidden=true;s2.hidden=false;if(et)et.textContent='Étape 2 sur 2 : vos coordonnées';const p=f.querySelector('input[name=prenom]');p&&p.focus()};
  audit(f,'.a2-ok')});

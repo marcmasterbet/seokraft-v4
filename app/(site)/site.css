@@ -560,3 +560,12 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .ct-cal-w p{margin:0;color:#4c4f45;font-size:15px;line-height:1.6}
 .ct-cal-w iframe{width:100%;height:700px;border:0;border-radius:14px;background:#fbf9f4}
 .ct-err{color:#8a2b1d;font-weight:600}
+
+/* Confirmation après l'envoi d'une demande d'audit */
+#audit-gratuit .a2-f.is-sent .a2-ok,#audit-visibilite .av-f.is-sent .av-ok{display:grid;gap:8px;justify-items:center;text-align:center;padding:26px 22px;font-size:15px;line-height:1.5;background:#e7e8dc;border-radius:14px;color:#2b3022}
+.a2-ok-ic{width:46px;height:46px;border-radius:50%;background:#5b6448;color:#fff;display:grid;place-items:center;font-size:24px;font-weight:700}
+.is-sent .a2-ok strong,.is-sent .av-ok strong{font-size:19px;color:#1f2418}
+.a2-ok-p{font-size:13px;color:#596247}
+.a2-ok-new{margin-top:6px;background:none;border:0;color:#3f4632;text-decoration:underline;font:inherit;font-size:13px;cursor:pointer}
+#audit-gratuit .a2-f.is-sent .a2-s1,#audit-gratuit .a2-f.is-sent .a2-s2{display:none!important}
+#audit-visibilite .av-f.is-sent>:not(.av-ok){display:none!important}
