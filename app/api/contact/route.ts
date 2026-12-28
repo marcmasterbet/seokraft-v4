@@ -40,7 +40,9 @@ function sameOrigin(request: Request) {
   }
 }
 
-const SUBJECTS = new Set(['Création de site internet', 'Refonte de site internet', 'Projet web avancé', 'SEO & GEO', 'Autre demande']);
+const SUBJECTS = new Set(['Création de site internet', 'Refonte de site internet', 'Projet web avancé', 'SEO & GEO', 'Autre demande',
+  /* Choix du formulaire de la page Contact du nouveau site */
+  'Référencement (SEO)', 'Textes de mon site (copywriting)', 'Maintenance ou hébergement']);
 
 export async function POST(request: Request) {
   try {

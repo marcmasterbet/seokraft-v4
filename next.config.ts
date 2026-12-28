@@ -40,11 +40,14 @@ const nextConfig: NextConfig = {
     // Anciennes adresses encore connues de Google : redirection permanente vers la page actuelle
     const to = (destination: string, ...sources: string[]) => sources.map((source) => ({ source, destination, permanent: true }));
     return [
-      ...to('/creation-site-internet/strasbourg', '/creation-site-internet-strasbourg', '/creation-site-internet', '/creation-site/strasbourg', '/creation-site/alsace', '/creation-site', '/creation-web'),
+      ...to('/creation-site-internet/strasbourg', '/creation-site-internet-strasbourg', '/creation-site-internet', '/creation-site/strasbourg', '/creation-site/alsace', '/creation-site', '/creation-web', '/creation-site-internet/molsheim', '/refonte-site-internet/strasbourg', '/refonte-site-internet'),
       ...to('/seo/strasbourg', '/seo', '/consultant-seo-strasbourg', '/seo-local', '/referencement-local', '/referencement-seo'),
-      ...to('/', '/site-internet-menuisier', '/site-internet-artisan', '/site-internet-electricien'),
+      ...to('/site-internet-artisan', '/site-internet-menuisier', '/site-internet-electricien'),
+      ...to('/', '/services'),
+      ...to('/contact', '/rendez-vous'),
+      ...to('/maintenance-site-internet', '/maintenance'),
+      ...to('/test-seo-gratuit', '/test-seo'),
       ...to('/audit-gratuit', '/audit-seo'),
-      ...to('/services', '/refonte-site-internet/strasbourg', '/refonte-site-internet'),
       ...to('/blog/geo', '/geo', '/blog-geo.html'),
       ...to('/blog/referencement-local-strasbourg', '/blog-seo-local.html', '/blog/seo-local'),
       ...to('/blog', '/blog-seo.html', '/blog/seo-2026'),

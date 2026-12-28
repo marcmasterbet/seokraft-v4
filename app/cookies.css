@@ -1,0 +1,26 @@
+.sk-cookie-overlay{position:fixed;inset:0;z-index:99999;background:rgba(17,17,15,.55);display:flex;align-items:flex-end;justify-content:center;padding:18px}
+.sk-cookie-panel{background:#f4f0e8;color:#11110f;border:1px solid #c9c5b9;border-radius:12px;padding:30px;width:min(100%,620px);box-shadow:0 15px 65px rgba(0,0,0,.22)}
+.sk-cookie-kicker{font-size:11px;letter-spacing:.16em;color:#596247;font-weight:700}
+.sk-cookie-panel h2{font-family:Georgia,serif;font-size:clamp(25px,4vw,35px);margin:12px 0}
+.sk-cookie-panel p{font-size:15px;line-height:1.65;margin-bottom:22px}
+.sk-cookie-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.sk-cookie-actions button,.sk-cookie-settings{cursor:pointer;border-radius:4px;padding:12px 20px;font-size:14px;font-weight:600}
+.sk-cookie-decline{background:transparent;color:#11110f;border:1px solid #11110f}
+.sk-cookie-accept{background:#596247;color:#fff;border:1px solid #596247}
+.sk-cookie-panel a{color:#596247;text-decoration:underline;font-size:13px}
+.sk-cookie-settings{background:transparent;border:1px solid #596247;color:#596247}
+@media(max-width:480px){.sk-cookie-panel{padding:22px}.sk-cookie-actions button{flex:1}}
+.footer-legal .sk-cookie-settings{background:none;border:0;padding:0;border-radius:0;color:inherit;font:inherit;font-size:calc(13px * var(--t, 1) / var(--z))!important;font-weight:400;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.sk-cookie-choices{display:flex;flex-direction:column;gap:12px;margin:0 0 18px}
+.sk-cookie-choices label{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid #d2cec3;background:#fbfaf7;cursor:pointer}
+.sk-cookie-choices input{width:18px;height:18px;margin-top:2px;accent-color:#596247;flex:none}
+.sk-cookie-choices span{display:flex;flex-direction:column;gap:3px}
+.sk-cookie-choices strong{font-size:14px}
+.sk-cookie-choices small{font-size:13px;color:#5f6158;line-height:1.45}
+.sk-cookie-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.sk-cookie-custom{background:none;border:0;padding:0;font:inherit;font-size:13px;font-weight:700;color:#11110f;text-decoration:underline;cursor:pointer}
+html:has(.crm) .sk-cookie-overlay{display:none!important}
+@media print{.sk-cookie-overlay{display:none!important}}
+.sk-cookie-panel{font-family:'DM Sans',system-ui,sans-serif}
+.sk-cookie-panel h2{font-family:'Playfair Display',Georgia,serif;font-weight:500}
+.sk-cookie-panel button{font-family:inherit}

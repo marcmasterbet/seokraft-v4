@@ -1,0 +1,2978 @@
+{
+ "accueil-page": {
+  "path": "/",
+  "title": "Création de sites internet en Alsace – SEOKRAFT",
+  "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace. Basé à Fegersheim.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.seokraft.fr/#site",
+     "url": "https://www.seokraft.fr/",
+     "name": "SEOKRAFT",
+     "inLanguage": "fr-FR",
+     "publisher": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Combien coûte un site internet ou une optimisation ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’optimisation de vos contenus commence à 190 € HT par page. Un site vitrine commence à 1 500 € HT et une boutique en ligne à 2 490 € HT. On fait le point pendant un appel gratuit, puis vous recevez un devis clair."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous réécrire mes textes sans refaire tout mon site ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je peux retravailler les textes d’une seule page ou de plusieurs. Je les mets en ligne pour vous, ou je vous les livre prêts à copier."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Continuez-vous le référencement après la mise en ligne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, si vous le souhaitez. Je propose un suivi SEO à Strasbourg et à distance, avec un rapport chaque mois. La maintenance du site est possible aussi, en option."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Un site vitrine peut-il vraiment m’apporter des clients ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, s’il apparaît quand on cherche votre métier, s’il donne confiance dès les premières secondes et s’il montre clairement comment vous contacter."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "J’ai déjà un site, pouvez-vous l’améliorer ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Pas besoin de tout refaire à chaque fois. Je peux travailler sur l’organisation des pages, les textes, la vitesse, le référencement ou ce qui freine les demandes de contact."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Travaillez-vous seulement à Strasbourg ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. SEOKRAFT est basé à Fegersheim, près de Strasbourg, et je travaille aussi à distance avec des entreprises partout en France."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "creation": {
+  "path": "/creation-site-internet/strasbourg",
+  "title": "Création de site internet à Strasbourg – SEOKRAFT",
+  "description": "Création de sites internet sur mesure à Strasbourg pour artisans, indépendants et TPE. Valorisez votre savoir-faire et développez votre visibilité sur Google.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/creation-site-internet/strasbourg#service",
+     "serviceType": "Création de site internet",
+     "name": "Création de site internet à Strasbourg",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "City",
+      "name": "Strasbourg"
+     },
+     "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 1500,
+       "priceCurrency": "EUR",
+       "valueAddedTaxIncluded": false
+      },
+      "description": "Site vitrine sur mesure à partir de 1 500 € HT ; boutique en ligne à partir de 2 490 € HT."
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Création de site internet à Strasbourg",
+       "item": "https://www.seokraft.fr/creation-site-internet/strasbourg"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/creation-site-internet/strasbourg#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il pour créer un site ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comptez 20 jours ouvrés, à partir du moment où j’ai reçu tous vos contenus : photos, logo et informations sur votre activité. Le délai exact est écrit sur votre devis."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous démarrer rapidement ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je peux commencer votre projet dès la signature du devis, sans liste d’attente."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Faut-il verser un acompte ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : 30 % à la signature du devis, pour lancer les travaux. Le solde de 70 % est réglé après votre validation du site, avant sa mise en ligne définitive."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Que dois-je préparer pour commencer ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous remplissez un questionnaire : il m’aide à bien comprendre votre activité, vos clients et vos objectifs. Vous y ajoutez votre logo et quelques photos, et on peut démarrer. Il vous manque quelque chose ? On en parle pendant l’appel."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Est-ce que vous rédigez les textes ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Vous me parlez de votre métier, j’écris des textes qui parlent à vos clients, puis vous les validez. C’est compris dans la création."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Mon site sera-t-il visible sur Google ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chaque site est construit avec des fondations SEO solides : structure, balises, contenus et performances. Le référencement demande toutefois du temps, et aucun positionnement ne peut être garanti. Un accompagnement SEO dédié est possible si vous souhaitez aller plus loin."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien de retouches sont incluses ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les retouches raisonnables sont illimitées, dans le cadre du périmètre défini au devis. Une nouvelle page ou une nouvelle fonctionnalité fait l’objet d’un complément."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pourrai-je modifier mon site moi-même ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, si vous le souhaitez. On choisit alors une solution simple à gérer, comme WordPress ou Shopify, et je vous montre comment faire. Si vous préférez ne pas y toucher, je m’en occupe."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pourrai-je ajouter des pages ou des fonctions plus tard ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Votre site peut grandir avec votre activité. Chaque ajout fait l’objet d’un petit devis avant de commencer."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Mon site m’appartient-il ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Le site et le nom de domaine sont à votre nom. Une fois la création payée, le site vous appartient : ses textes, ses images et son code. Je vous remets les fichiers et le code sur simple demande, à partir de la dernière sauvegarde de la semaine. Avec Shopify, la boutique reste hébergée chez Shopify."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quels frais faut-il prévoir en plus de la création ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le nom de domaine, que vous achetez à votre nom, et l’hébergement. La maintenance n’est pas obligatoire, mais je vous la conseille pour garder un site sûr et à jour. Tout est indiqué sur le devis, avant de commencer."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "artisan": {
+  "path": "/site-internet-artisan",
+  "title": "Création de site internet pour artisan en Alsace – SEOKRAFT",
+  "description": "Création de sites internet pour artisans en Alsace. Valorisez votre savoir-faire, développez votre visibilité sur Google et attirez de nouveaux clients.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/creation-site-internet/artisan#service",
+     "name": "Création de site internet pour artisan",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "France"
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/creation-site-internet/artisan#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il pour créer un site d’artisan ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comptez 20 jours ouvrés, à partir du moment où j’ai reçu tous vos contenus : photos, logo et informations sur votre activité. Le délai exact est écrit sur votre devis."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Est-ce que mon site sera visible sur Google ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il est construit pour : un titre clair par page, vos prestations, votre ville et une structure propre. Le référencement demande du temps, et personne ne peut garantir une place précise. Un accompagnement SEO est possible pour aller plus loin."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "J’ai déjà une fiche Google. Pourquoi avoir un site en plus ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La fiche aide à vous trouver sur Google Maps. Le site montre vos réalisations, explique vos prestations et donne envie de vous demander un devis. Les deux se complètent."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Je n’ai pas le temps d’écrire les textes. Comment faire ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C’est moi qui les écris. Vous me parlez de votre métier, je rédige, puis vous validez. Le copywriting est compris dans la création."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Je n’ai pas beaucoup de photos. Est-ce un problème ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, on peut commencer avec quelques photos prises au téléphone. Vos propres chantiers rassurent toujours plus que des images toutes faites."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quel site choisir pour mon entreprise ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ça dépend de votre métier, de vos clients et de ce que vous voulez qu’ils fassent : vous appeler, demander un devis ou acheter en ligne. Pendant l’appel de 20 minutes, on fait le point ensemble et je vous propose le site le plus adapté, avec un prix clair. Vous n’avez rien à gérer : je m’occupe de la technique, des textes et du référencement."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pourrai-je ajouter une boutique plus tard ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. On peut démarrer avec un site vitrine, puis ajouter la vente en ligne quand vous en avez besoin. Cet ajout fait l’objet d’un nouveau devis. Si la boutique est faite avec Shopify, elle reste hébergée chez Shopify."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Travaillez-vous seulement en Alsace ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, je travaille dans toute la France. Tout se fait en visio, par téléphone et par e-mail. Près de Strasbourg, on peut aussi se rencontrer."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "copywriting": {
+  "path": "/copywriting",
+  "title": "Copywriting : rédaction des textes de votre site – SEOKRAFT",
+  "description": "Rédaction professionnelle des textes de votre site internet. Des contenus pensés pour convaincre vos visiteurs et améliorer votre visibilité. Dès 190 € HT.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/copywriting#service",
+     "name": "Copywriting pour site internet",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "France"
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/copywriting#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "C’est quoi, le copywriting ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C’est l’art d’écrire des textes qui donnent envie d’agir : appeler, demander un devis, réserver ou acheter. On ne remplit pas une page, on répond aux questions que se pose votre client."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dois-je refaire tout mon site ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Si votre site est sain, on garde le design et on retravaille seulement les textes, l’ordre des blocs et les boutons."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quelles pages pouvez-vous réécrire ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’accueil, une page de prestation, une page de vente, une fiche produit ou votre page À propos. On commence par celle qui compte le plus pour vos clients."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Travaillez-vous sur WordPress ou Shopify ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, et aussi sur les sites créés sur mesure. Si votre site utilise un autre outil, je vous livre les textes prêts à copier."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Le référencement est-il pris en compte ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. J’utilise les mots que vos clients tapent sur Google, sans les répéter partout. Pour aller plus loin, un accompagnement SEO complet est possible."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous garantir plus de ventes ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, et méfiez-vous de ceux qui le promettent. Les ventes dépendent aussi de votre offre, de vos prix et du nombre de visiteurs. Je peux rendre votre message plus clair et plus convaincant."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien coûte la réécriture d’une page ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une page à ajuster commence à 190 € HT, une page réécrite à 390 € HT. Le prix exact dépend de la longueur de la page et de votre métier, et il est fixé avec vous avant de commencer."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Et si un texte ne me plaît pas ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On le retravaille ensemble. Rien n’est mis en ligne sans votre accord."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cela dépend du nombre de pages. Le délai est indiqué sur votre devis, avant de commencer."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "seo": {
+  "path": "/seo/strasbourg",
+  "title": "Référencement naturel à Strasbourg – SEOKRAFT",
+  "description": "Référencement naturel à Strasbourg et en Alsace : audit, optimisation et suivi pour développer votre visibilité sur Google et dans les moteurs de recherche IA.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/seo#service",
+     "name": "Référencement naturel (SEO)",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "France"
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/seo#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Combien coûte un référencement ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un audit détaillé coûte 100 € HT, un pack local commence à 450 € HT et un suivi à 199 € HT par mois. Les 100 € de l’audit sont déduits si vous continuez avec le pack ou le suivi. Le devis précise ce qui est fait, dans quel délai et à quel prix."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il pour voir des résultats ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comptez souvent plusieurs mois. Google doit lire vos pages, les comprendre et les comparer aux autres. Cela dépend de votre métier, de votre ville, de vos concurrents et de l’état de votre site."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous garantir la première place sur Google ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Personne ne peut la garantir, car c’est Google qui décide. Je peux en revanche travailler tout ce qui aide votre site à être compris et trouvé."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Puis-je améliorer mon référencement sans refaire mon site ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, dans beaucoup de cas. On peut travailler les titres, les textes, les liens entre vos pages et la vitesse. Si votre site bloque vraiment, je vous le dis avant d’aller plus loin."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quelle différence entre référencement local et naturel ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le référencement naturel, c’est apparaître sur Google sans payer de publicité. Le référencement local vise les recherches près de chez vous, comme « plombier Strasbourg », et les résultats de Google Maps."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vous n’avez pas encore de fiche Google ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je la crée avec vous dans le suivi mensuel : catégories, description, horaires, photos et secteur. La vérification est faite par Google, souvent par vidéo ou par courrier : je vous accompagne à chaque étape."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Mon site peut-il apparaître dans ChatGPT et les autres IA ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, c’est possible. Les IA s’appuient sur des sites clairs, bien structurés et reconnus. Je travaille aussi ces points, et je surveille votre visibilité sur Google et Bing, que certaines IA utilisent pour chercher leurs réponses. Mais personne ne peut garantir d’être cité."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Le référencement remplace-t-il la publicité Google ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, ce sont deux choses différentes. La publicité s’arrête quand vous arrêtez de payer. Le référencement prend plus de temps, mais il se construit dans la durée. Les deux peuvent se compléter."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Travaillez-vous seulement à Strasbourg ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Je suis basé à Fegersheim, près de Strasbourg, et je travaille à distance avec des entreprises partout en France."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "La maintenance est-elle comprise ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, c’est un service à part. Le référencement travaille votre visibilité. La maintenance garde votre site sûr et à jour. Elle n’est pas obligatoire, mais je vous la conseille."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "maintenance": {
+  "path": "/maintenance-site-internet",
+  "title": "Maintenance de site internet en Alsace – SEOKRAFT",
+  "description": "Maintenance de site internet : mises à jour, sauvegardes, sécurité et petites modifications. Formules dès 59 € HT par mois.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/maintenance#service",
+     "name": "Maintenance de site internet",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "France"
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/maintenance#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Puis-je vous confier un site que vous n’avez pas créé ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je commence par un contrôle de votre site : accès, sauvegardes, mises à jour et problèmes éventuels. Je vous dis ensuite ce qui est possible, avant tout engagement."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Travaillez-vous seulement sur WordPress ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Je m’occupe des sites WordPress, des boutiques Shopify et des sites créés sur mesure. Les actions dépendent de l’outil et des accès que vous me donnez."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quelle différence entre les deux formules ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La maintenance est la même. La seule différence, c’est l’hébergement : avec la deuxième formule, votre site est hébergé chez moi, et je gère aussi sa mise en ligne et son adresse sécurisée."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "La maintenance empêche-t-elle tout piratage ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aucun site n’est protégé à 100 %. Mais un site à jour, surveillé et sauvegardé est beaucoup moins exposé. En cas de piratage, je fais le diagnostic sous 24 h ouvrées. La remise en état est chiffrée à part."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quelles modifications sont comprises ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les petites modifications : changer un texte, une photo, un horaire ou un prix. Les grosses modifications, comme une nouvelle page, une nouvelle fonction ou une refonte, font l’objet d’un devis à part."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Que se passe-t-il si mon site tombe en panne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous me prévenez et je prends le problème en charge sous 24 h, les jours ouvrés. Grâce aux sauvegardes, votre site peut être remis en ligne plus vite."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Le nom de domaine est-il compris ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Le nom de domaine est acheté à votre nom et reste à vous. Son renouvellement est à votre charge, chaque année, auprès de la société où vous l’avez acheté (OVH, Hostinger…)."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "La maintenance remplace-t-elle le référencement ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. La maintenance garde votre site sûr, rapide et à jour. Le référencement travaille votre visibilité sur Google. Les deux vont bien ensemble."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Y a-t-il un engagement ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Le contrat est mensuel et sans durée d’engagement. Vous pouvez l’arrêter à tout moment, avec un mois de préavis."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "realisations-page": {
+  "path": "/realisations",
+  "title": "Réalisations : sites internet créés par SEOKRAFT",
+  "description": "Découvrez les sites réalisés par SEOKRAFT : sites vitrines, pages de prospection et projets sur mesure pour indépendants et entreprises.",
+  "noindex": false,
+  "article": false,
+  "ld": null
+ },
+ "apropos-page": {
+  "path": "/a-propos",
+  "title": "À propos : Marc Bretzner, fondateur de SEOKRAFT",
+  "description": "Marc Bretzner, fondateur de SEOKRAFT à Fegersheim : 15 ans d’expérience en développement web au service des artisans, indépendants et petites entreprises.",
+  "noindex": false,
+  "article": false,
+  "ld": null
+ },
+ "contact-page": {
+  "path": "/contact",
+  "title": "Contact et prise de rendez-vous – SEOKRAFT",
+  "description": "Parlons de votre projet de site internet. Réservez un échange de 20 minutes sans engagement ou contactez directement SEOKRAFT, basé à Fegersheim.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/contact#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Sous combien de temps répondez-vous ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je réponds à vos messages sous 24 heures ouvrées. Vous pouvez aussi réserver directement un appel depuis l’agenda de cette page."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pour quels projets puis-je vous contacter ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Création ou refonte de site, référencement sur Google, réécriture de vos textes, maintenance ou hébergement. Si vous ne savez pas encore ce qu’il vous faut, on en parle ensemble."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Que deviennent mes informations ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elles servent seulement à répondre à votre demande. Elles ne sont jamais revendues. Tout est expliqué dans la politique de confidentialité."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous garantir la première place sur Google ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Personne ne peut le garantir honnêtement. Je vous garantis un travail propre, expliqué et suivi, pour donner à votre site les meilleures chances d’être trouvé."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Et après la mise en ligne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous pouvez choisir une formule de maintenance, avec ou sans hébergement, pour garder votre site sûr, à jour et suivi dans le temps."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "tarifs-page": {
+  "path": "/tarifs",
+  "title": "Tarifs création de site internet et SEO – SEOKRAFT",
+  "description": "Découvrez les tarifs SEOKRAFT pour la création de sites internet, le copywriting, le référencement et la maintenance. Des prix de départ transparents.",
+  "noindex": false,
+  "article": false,
+  "ld": null
+ },
+ "blog-page": {
+  "path": "/blog",
+  "title": "Blog : créer son site et être trouvé sur Google – SEOKRAFT",
+  "description": "Conseils pratiques pour créer votre site internet, comprendre les tarifs, améliorer votre visibilité sur Google et développer votre clientèle.",
+  "noindex": false,
+  "article": false,
+  "ld": null
+ },
+ "test-seo": {
+  "path": "/test-seo-gratuit",
+  "title": "Test SEO gratuit : évaluez votre site en 2 minutes",
+  "description": "Évaluez la visibilité de votre site internet en 2 minutes grâce à 15 questions. Identifiez vos points faibles et vos priorités d’amélioration SEO.",
+  "noindex": false,
+  "article": false,
+  "ld": null
+ },
+ "audit-visibilite": {
+  "path": "/audit-visibilite-google",
+  "title": "Audit de votre visibilité Google – SEOKRAFT",
+  "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace. Basé à Fegersheim.",
+  "noindex": true,
+  "article": false,
+  "ld": null
+ },
+ "audit-gratuit": {
+  "path": "/audit-gratuit",
+  "title": "Audit gratuit de votre visibilité Google – SEOKRAFT",
+  "description": "Demandez l’audit gratuit de votre visibilité Google : référencement, qualité des contenus et aspects techniques. Identifiez vos priorités d’amélioration.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/audit-gratuit#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "C’est vraiment gratuit ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Aucun paiement, aucun engagement. L’audit vous appartient : vous pouvez corriger les points vous-même, les confier à quelqu’un d’autre ou me demander de l’aide."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Qui fait l’audit ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Votre site est vérifié point par point : ce que voit Google, la vitesse mesurée par Google lui-même, ce qui permet de vous joindre et les obligations légales. Chaque constat est vérifiable, rien n’est deviné. Puis je relis chaque audit moi-même avant de vous l’envoyer."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Mon site va-t-il être modifié ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. L’analyse lit votre site comme le ferait un visiteur. Rien n’est modifié, aucun formulaire n’est envoyé."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Que devient mon adresse e-mail ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elle sert à vous envoyer votre audit, puis éventuellement à vous demander s’il vous a été utile. Elle n’est jamais vendue ni cédée, et vous pouvez demander sa suppression à tout moment."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Et refaire mon site, ça coûte combien ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’optimisation de vos contenus commence à 190 € HT par page. Un site vitrine commence à 1 500 € HT et une boutique en ligne à 2 490 € HT. Mais rien ne vous oblige à refaire votre site : souvent, quelques corrections suffisent."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "fegersheim": {
+  "path": "/creation-site-internet/fegersheim",
+  "title": "Création de site internet à Fegersheim (67640) – SEOKRAFT",
+  "description": "Création de sites internet à Fegersheim (67640). SEOKRAFT accompagne les entreprises locales avec des sites sur mesure pensés pour leur visibilité sur Google.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/creation-site-internet/fegersheim#service",
+     "serviceType": "Création de site internet",
+     "name": "Création de site internet à Fegersheim",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "City",
+      "name": "Fegersheim"
+     },
+     "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 1500,
+       "priceCurrency": "EUR",
+       "valueAddedTaxIncluded": false
+      },
+      "description": "Site vitrine sur mesure à partir de 1 500 € HT ; boutique en ligne à partir de 2 490 € HT."
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Création de site internet à Fegersheim",
+       "item": "https://www.seokraft.fr/creation-site-internet/fegersheim"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/creation-site-internet/fegersheim#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Où est situé SEOKRAFT ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SEOKRAFT est implanté à Fegersheim (67640), dans le Bas-Rhin. J’accompagne les artisans, commerçants, indépendants et petites entreprises de Fegersheim, Lipsheim, Eschau, Geispolsheim et des communes environnantes, ainsi que partout en France."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien coûte la création d’un site internet à Fegersheim ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La création d’un site vitrine sur mesure débute à 1 500 € HT et celle d’une boutique en ligne à 2 490 € HT. Chaque projet fait l’objet d’un devis personnalisé, établi selon vos besoins, les fonctionnalités souhaitées et vos objectifs commerciaux."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il pour créer mon site internet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comptez 20 jours ouvrés, à partir du moment où j’ai reçu tous vos contenus : textes, photos, logo et informations sur votre activité. Le délai exact est écrit sur votre devis, avant le démarrage de la création."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Mon site pourra-t-il être visible sur Google à Fegersheim et dans les environs ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Votre site est conçu en tenant compte du référencement naturel, de votre activité et de votre zone géographique. L’objectif est d’améliorer progressivement votre visibilité auprès des personnes qui recherchent vos prestations. Les résultats dépendent notamment de la concurrence et de l’évolution de votre présence en ligne."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvons-nous nous rencontrer pour parler de mon projet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Étant installé à Fegersheim, je peux vous rencontrer sur rendez-vous dans le secteur. Nous pouvons également échanger en visioconférence, selon vos disponibilités."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous améliorer mon site internet existant ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Si vous possédez déjà un site internet, nous pouvons étudier son contenu, sa structure, son apparence et son référencement afin d’identifier les améliorations pertinentes pour votre entreprise."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Proposez-vous un accompagnement après la mise en ligne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je propose des solutions de maintenance et d’hébergement pour assurer le suivi technique de votre site internet. Nous définissons ensemble l’accompagnement adapté à vos besoins."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Qui sera mon interlocuteur pendant la création de mon site ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous échangez directement avec moi, Marc Bretzner, fondateur de SEOKRAFT et développeur web indépendant. Je vous accompagne personnellement tout au long de votre projet, sans intermédiaire."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "illkirch-graffenstaden": {
+  "path": "/creation-site-internet/illkirch-graffenstaden",
+  "title": "Création de site internet à Illkirch-Graffenstaden",
+  "description": "Création de site internet à Illkirch-Graffenstaden. Démarquez-vous de vos concurrents avec un site sur mesure, conçu par un développeur basé à Fegersheim.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/creation-site-internet/illkirch-graffenstaden#service",
+     "serviceType": "Création de site internet",
+     "name": "Création de site internet à Illkirch-Graffenstaden",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "City",
+      "name": "Illkirch-Graffenstaden"
+     },
+     "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 1500,
+       "priceCurrency": "EUR",
+       "valueAddedTaxIncluded": false
+      },
+      "description": "Site vitrine sur mesure à partir de 1 500 € HT ; boutique en ligne à partir de 2 490 € HT."
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Création de site internet à Illkirch-Graffenstaden",
+       "item": "https://www.seokraft.fr/creation-site-internet/illkirch-graffenstaden"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/creation-site-internet/illkirch-graffenstaden#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Intervenez-vous à Illkirch-Graffenstaden ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Installé à Fegersheim, j’accompagne les artisans, commerçants, indépendants et dirigeants de TPE à Illkirch-Graffenstaden, Ostwald, Geispolsheim et dans l’ensemble de l’Eurométropole de Strasbourg. Nous pouvons échanger en personne sur rendez-vous ou en visioconférence."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien coûte la création d’un site internet à Illkirch-Graffenstaden ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La création d’un site vitrine sur mesure débute à 1 500 € HT et celle d’une boutique en ligne à 2 490 € HT. Le tarif dépend de vos besoins, des fonctionnalités et de vos objectifs de visibilité. Vous recevez un devis détaillé avant tout engagement."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il pour créer mon site internet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comptez 20 jours ouvrés à partir de la réception de tous vos contenus. Le délai dépend du nombre de pages, des fonctionnalités et de la disponibilité des contenus. Un calendrier prévisionnel vous est communiqué avant le démarrage du projet."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Comment attirer davantage de clients à Illkirch grâce à Google ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je travaille la structure de votre site, vos contenus, vos prestations et votre zone d’intervention pour améliorer votre potentiel de visibilité locale. La cohérence avec votre fiche d’établissement Google est également importante. Le référencement naturel s’inscrit dans la durée et aucun classement ne peut être garanti."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous améliorer mon site internet existant ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. J’analyse votre site actuel pour identifier les possibilités d’amélioration : visibilité sur Google, rapidité, présentation de vos prestations et parcours de vos visiteurs. Une refonte complète n’est pas systématiquement nécessaire."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Proposez-vous un accompagnement après la mise en ligne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je propose des solutions de maintenance et d’hébergement pour accompagner votre entreprise après la mise en ligne et permettre à votre site d’évoluer avec votre activité."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Qui sera mon interlocuteur pendant mon projet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous échangez directement avec moi, Marc Bretzner, fondateur de SEOKRAFT et développeur web indépendant disposant de 15 ans d’expérience. Je vous accompagne personnellement tout au long de votre projet."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "obernai": {
+  "path": "/creation-site-internet/obernai",
+  "title": "Création de site internet à Obernai – SEOKRAFT",
+  "description": "Création de site internet à Obernai : site vitrine ou boutique en ligne pour artisans, commerces, restaurants et hébergements. Développez votre clientèle.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/creation-site-internet/obernai#service",
+     "serviceType": "Création de site internet",
+     "name": "Création de site internet à Obernai",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "City",
+      "name": "Obernai"
+     },
+     "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 1500,
+       "priceCurrency": "EUR",
+       "valueAddedTaxIncluded": false
+      },
+      "description": "Site vitrine sur mesure à partir de 1 500 € HT ; boutique en ligne à partir de 2 490 € HT."
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Création de site internet à Obernai",
+       "item": "https://www.seokraft.fr/creation-site-internet/obernai"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/creation-site-internet/obernai#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Intervenez-vous à Obernai et dans les communes environnantes ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Installé à Fegersheim, j’accompagne les entreprises d’Obernai, de Rosheim, de Barr, d’Ottrott, de Boersch et des communes environnantes. Nous pouvons échanger sur rendez-vous ou en visioconférence, selon vos disponibilités."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien coûte la création d’un site internet à Obernai ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La création d’un site vitrine sur mesure débute à 1 500 € HT et celle d’une boutique en ligne à 2 490 € HT. Le tarif dépend du nombre de pages, des fonctionnalités, des contenus et de vos objectifs de visibilité. Chaque projet fait l’objet d’un devis personnalisé avant tout engagement."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il pour créer mon site internet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comptez 20 jours ouvrés à partir de la réception de tous vos contenus. Le délai dépend de la complexité du projet, du nombre de pages et de la disponibilité des contenus. Un calendrier prévisionnel vous est communiqué avant le démarrage du projet."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Comment attirer davantage de clients à Obernai grâce à Google ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le référencement naturel repose notamment sur des contenus pertinents, une structure technique optimisée et une présence locale cohérente. Je travaille votre visibilité en fonction des prestations que vous proposez et des communes dans lesquelles vous souhaitez développer votre clientèle. Les résultats se construisent progressivement, sans garantie de positionnement."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Mon site internet peut-il m’aider à attirer une clientèle touristique ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Obernai bénéficie d’une situation privilégiée sur la route des vins d’Alsace. Pour les restaurants, hébergements, commerces et domaines viticoles, un site internet permet de présenter leurs offres aux visiteurs qui préparent leur séjour, de faciliter les réservations et de communiquer les informations pratiques."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Puis-je vendre mes produits locaux sur Internet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Une boutique en ligne permet aux commerçants, artisans, producteurs et viticulteurs de commercialiser leurs produits au-delà du pays d’Obernai. Vos clients peuvent ainsi retrouver vos produits et commander après leur passage en Alsace."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous améliorer mon site internet existant ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. J’analyse votre site actuel, sa structure, ses performances, ses contenus et sa visibilité sur Google. Selon les résultats, je vous recommande des améliorations ciblées ou une refonte complète si celle-ci est réellement justifiée."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Proposez-vous un accompagnement après la mise en ligne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je propose des solutions d’hébergement, de maintenance et d’accompagnement pour assurer le bon fonctionnement de votre site internet et le faire évoluer avec votre entreprise."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Qui sera mon interlocuteur pendant mon projet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous échangez directement avec moi, Marc Bretzner, développeur web indépendant et fondateur de SEOKRAFT. Fort de 15 ans d’expérience dans le développement web, je vous accompagne de la définition de vos besoins à la mise en ligne de votre site internet."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "geispolsheim": {
+  "path": "/creation-site-internet/geispolsheim",
+  "title": "Création de site internet à Geispolsheim – SEOKRAFT",
+  "description": "Création de site internet à Geispolsheim pour artisans, commerces et entreprises de services. Plus de visibilité sur Google et de demandes de devis.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/creation-site-internet/geispolsheim#service",
+     "serviceType": "Création de site internet",
+     "name": "Création de site internet à Geispolsheim",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "City",
+      "name": "Geispolsheim"
+     },
+     "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 1500,
+       "priceCurrency": "EUR",
+       "valueAddedTaxIncluded": false
+      },
+      "description": "Site vitrine sur mesure à partir de 1 500 € HT ; boutique en ligne à partir de 2 490 € HT."
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Création de site internet à Geispolsheim",
+       "item": "https://www.seokraft.fr/creation-site-internet/geispolsheim"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/creation-site-internet/geispolsheim#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Intervenez-vous à Geispolsheim et dans les communes voisines ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Installé à Fegersheim, j’accompagne les entreprises de Geispolsheim, Blaesheim, Entzheim, Lingolsheim et plus largement du sud de l’Eurométropole de Strasbourg. Nous pouvons nous rencontrer sur rendez-vous ou échanger en visioconférence."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien coûte la création d’un site internet à Geispolsheim ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La création d’un site vitrine sur mesure débute à 1 500 € HT et celle d’une boutique en ligne à 2 490 € HT. Le tarif définitif dépend de vos besoins, des fonctionnalités souhaitées et de vos objectifs commerciaux. Chaque projet fait l’objet d’un devis personnalisé."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il pour créer mon site internet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comptez 20 jours ouvrés à partir de la réception de tous vos contenus. Le délai de réalisation dépend de la complexité du projet, du nombre de pages et des contenus à intégrer. Un calendrier prévisionnel vous est communiqué avant le démarrage du projet."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Mon site internet peut-il m’aider à développer une clientèle professionnelle ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Que vous soyez artisan, prestataire de services ou fournisseur d’entreprises, votre site internet peut valoriser vos compétences, présenter vos références et faciliter les demandes de devis auprès des professionnels de Geispolsheim et des zones d’activité environnantes."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Comment améliorer ma visibilité sur Google à Geispolsheim ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je travaille sur la structure de votre site, ses contenus, ses performances techniques et la cohérence de votre présence locale sur Google. L’objectif est de faciliter votre découverte par les personnes qui recherchent précisément vos prestations dans votre secteur géographique."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dois-je forcément refaire entièrement mon site internet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Une analyse de votre site actuel permet d’identifier les améliorations nécessaires. Une optimisation ciblée peut parfois suffire, sans engager une refonte complète."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Proposez-vous un accompagnement après la mise en ligne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je propose des solutions d’hébergement, de maintenance et d’accompagnement pour assurer le bon fonctionnement de votre site et le faire évoluer selon vos besoins."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Qui sera mon interlocuteur pendant mon projet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous échangez directement avec moi, Marc Bretzner, développeur web indépendant et fondateur de SEOKRAFT. Je vous accompagne personnellement à chaque étape de votre projet, sans intermédiaire."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erstein": {
+  "path": "/creation-site-internet/erstein",
+  "title": "Création de site internet à Erstein – SEOKRAFT",
+  "description": "Création de site internet à Erstein et dans le Grand Ried. Un site sur mesure pour compléter le bouche-à-oreille et attirer de nouveaux clients.",
+  "noindex": false,
+  "article": false,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.seokraft.fr/#entreprise",
+     "name": "SEOKRAFT",
+     "url": "https://www.seokraft.fr/",
+     "email": "contact@seokraft.fr",
+     "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace.",
+     "founder": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "jobTitle": "Développeur web indépendant"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fegersheim",
+      "postalCode": "67640",
+      "addressRegion": "Grand Est",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "City",
+       "name": "Strasbourg"
+      },
+      {
+       "@type": "City",
+       "name": "Fegersheim"
+      },
+      {
+       "@type": "City",
+       "name": "Illkirch-Graffenstaden"
+      },
+      {
+       "@type": "City",
+       "name": "Geispolsheim"
+      },
+      {
+       "@type": "City",
+       "name": "Erstein"
+      },
+      {
+       "@type": "City",
+       "name": "Obernai"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Alsace"
+      },
+      {
+       "@type": "Country",
+       "name": "France"
+      }
+     ]
+    },
+    {
+     "@type": "Service",
+     "@id": "https://www.seokraft.fr/creation-site-internet/erstein#service",
+     "serviceType": "Création de site internet",
+     "name": "Création de site internet à Erstein",
+     "provider": {
+      "@id": "https://www.seokraft.fr/#entreprise"
+     },
+     "areaServed": {
+      "@type": "City",
+      "name": "Erstein"
+     },
+     "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 1500,
+       "priceCurrency": "EUR",
+       "valueAddedTaxIncluded": false
+      },
+      "description": "Site vitrine sur mesure à partir de 1 500 € HT ; boutique en ligne à partir de 2 490 € HT."
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Création de site internet à Erstein",
+       "item": "https://www.seokraft.fr/creation-site-internet/erstein"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.seokraft.fr/creation-site-internet/erstein#faq",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Intervenez-vous à Erstein et dans le Grand Ried ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Installé à Fegersheim, j’accompagne les entreprises d’Erstein, de Benfeld, de Gerstheim, de Nordhouse, d’Osthouse et des communes environnantes. Nos échanges peuvent se dérouler en rendez-vous physique ou en visioconférence."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien coûte la création d’un site internet à Erstein ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La création d’un site vitrine sur mesure débute à 1 500 € HT et celle d’une boutique en ligne à 2 490 € HT. Le tarif définitif dépend de vos besoins, des fonctionnalités souhaitées et de vos objectifs commerciaux. Chaque projet fait l’objet d’un devis personnalisé."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien de temps faut-il pour créer mon site internet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comptez 20 jours ouvrés à partir de la réception de tous vos contenus. Le délai dépend de la complexité du projet, du nombre de pages et des contenus à préparer. Un calendrier prévisionnel vous est communiqué avant le démarrage de votre projet."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Puis-je être visible sur Google dans plusieurs communes du Grand Ried ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Le référencement naturel local permet de travailler votre visibilité dans les communes où vous exercez réellement votre activité. Les contenus de votre site sont construits autour de vos prestations et de votre zone d’intervention. Aucun classement ne peut toutefois être garanti."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Le bouche-à-oreille fonctionne déjà pour mon entreprise. Pourquoi créer un site internet ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Votre site internet complète les recommandations de vos clients. Lorsqu’une personne entend parler de votre entreprise, elle peut consulter vos réalisations, découvrir vos prestations et trouver facilement vos coordonnées. Vous renforcez ainsi votre crédibilité tout en développant de nouvelles opportunités commerciales."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pouvez-vous améliorer mon site internet sans tout refaire ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, lorsque sa structure technique le permet. J’analyse votre site existant afin d’identifier les améliorations pertinentes en matière de contenus, de navigation, de référencement naturel et d’efficacité commerciale."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Assurez-vous le suivi de mon site après sa mise en ligne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je propose un accompagnement pour l’hébergement, la maintenance technique et les évolutions de votre site internet. Vous conservez un interlocuteur direct et la maîtrise de votre présence en ligne."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "page-404": {
+  "path": null,
+  "title": "Page introuvable – SEOKRAFT",
+  "description": "Création de sites internet sur mesure et référencement naturel pour les artisans, indépendants et petites entreprises en Alsace. Basé à Fegersheim.",
+  "noindex": true,
+  "article": false,
+  "ld": null
+ },
+ "mentions-legales": {
+  "path": "/mentions-legales",
+  "title": "Mentions légales – SEOKRAFT",
+  "description": "Mentions légales du site seokraft.fr : éditeur SEOKRAFT (SASU en cours de formation, Fegersheim), hébergeur et données personnelles.",
+  "noindex": false,
+  "article": false,
+  "ld": null
+ },
+ "cgv": {
+  "path": "/cgv",
+  "title": "Conditions générales de vente – SEOKRAFT",
+  "description": "Conditions générales de vente de SEOKRAFT : devis, prix HT, délai de 20 jours ouvrés, hébergement, maintenance et fin de contrat.",
+  "noindex": false,
+  "article": false,
+  "ld": null
+ },
+ "confidentialite": {
+  "path": "/politique-de-confidentialite",
+  "title": "Politique de confidentialité – SEOKRAFT",
+  "description": "Politique de confidentialité et cookies de SEOKRAFT : données collectées, durée de conservation, prestataires et vos droits.",
+  "noindex": false,
+  "article": false,
+  "ld": null
+ },
+ "blog-visibilite-bing-copilot": {
+  "path": "/blog/visibilite-bing-copilot",
+  "title": "Bing et Copilot : rendre son site visible – SEOKRAFT",
+  "description": "Copilot s’appuie sur l’index de Bing. Comment inscrire votre site dans Bing Webmaster Tools, vérifier son indexation et suivre vos citations IA.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Bing et Copilot : pourquoi votre site doit aussi y être visible",
+     "description": "Copilot s’appuie sur l’index de Bing. Comment inscrire votre site dans Bing Webmaster Tools, vérifier son indexation et suivre vos citations IA.",
+     "datePublished": "2026-12-15",
+     "dateModified": "2026-12-28",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/visibilite-bing-copilot",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bing et Copilot : pourquoi votre site doit aussi y être visible",
+       "item": "https://www.seokraft.fr/blog/visibilite-bing-copilot"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-emails-site-indesirables": {
+  "path": "/blog/emails-site-indesirables",
+  "title": "E-mails en indésirables : SPF, DKIM, DMARC – SEOKRAFT",
+  "description": "Demandes de devis perdues, e-mails en spam : comprendre SPF, DKIM et DMARC, vérifier votre domaine en 5 minutes et corriger les réglages.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Pourquoi les e-mails de votre site arrivent-ils dans les indésirables ?",
+     "description": "Demandes de devis perdues, e-mails en spam : comprendre SPF, DKIM et DMARC, vérifier votre domaine en 5 minutes et corriger les réglages.",
+     "datePublished": "2026-12-15",
+     "dateModified": "2026-12-28",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/emails-site-indesirables",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Pourquoi les e-mails de votre site arrivent-ils dans les indésirables ?",
+       "item": "https://www.seokraft.fr/blog/emails-site-indesirables"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-site-invisible-google": {
+  "path": "/blog/site-invisible-google",
+  "title": "Site introuvable sur Google : 9 causes et solutions",
+  "description": "Votre site n’apparaît pas sur Google ? Les 9 causes les plus fréquentes, comment les vérifier en quelques minutes et quoi corriger d’abord.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Pourquoi mon site n’apparaît pas sur Google ?",
+     "description": "Votre site n’apparaît pas sur Google ? Les 9 causes les plus fréquentes, comment les vérifier en quelques minutes et quoi corriger d’abord.",
+     "datePublished": "2026-11-22",
+     "dateModified": "2026-11-22",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/site-invisible-google",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Pourquoi mon site n’apparaît pas sur Google ?",
+       "item": "https://www.seokraft.fr/blog/site-invisible-google"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-referencement-local-strasbourg": {
+  "path": "/blog/referencement-local-strasbourg",
+  "title": "Référencement local à Strasbourg : le guide – SEOKRAFT",
+  "description": "Pages par ville, avis, coordonnées identiques partout : les actions concrètes pour être trouvé quand on cherche votre métier à Strasbourg.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Référencement local : comment être trouvé par les clients de votre ville ?",
+     "description": "Pages par ville, avis, coordonnées identiques partout : les actions concrètes pour être trouvé quand on cherche votre métier à Strasbourg.",
+     "datePublished": "2026-11-22",
+     "dateModified": "2026-12-28",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/referencement-local-strasbourg",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Référencement local : comment être trouvé par les clients de votre ville ?",
+       "item": "https://www.seokraft.fr/blog/referencement-local-strasbourg"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-choisir-createur-site-internet-strasbourg": {
+  "path": "/blog/choisir-createur-site-internet-strasbourg",
+  "title": "Choisir son créateur de site à Strasbourg – SEOKRAFT",
+  "description": "Freelance ou agence, réalisations, avis, devis, propriété du site : les critères pour bien choisir son créateur de site internet à Strasbourg.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Comment choisir son créateur de site internet à Strasbourg ?",
+     "description": "Freelance ou agence, réalisations, avis, devis, propriété du site : les critères pour bien choisir son créateur de site internet à Strasbourg.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-12-28",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/choisir-createur-site-internet-strasbourg",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Comment choisir son créateur de site internet à Strasbourg ?",
+       "item": "https://www.seokraft.fr/blog/choisir-createur-site-internet-strasbourg"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-site-vitrine-ou-e-commerce": {
+  "path": "/blog/site-vitrine-ou-e-commerce",
+  "title": "Site vitrine ou site e-commerce : que choisir ? – SEOKRAFT",
+  "description": "Site vitrine ou boutique en ligne ? Différences, coûts, obligations légales dont l’accessibilité, et cas concrets pour choisir le bon type de site.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Site vitrine ou site e-commerce : que choisir ?",
+     "description": "Site vitrine ou boutique en ligne ? Différences, coûts, obligations légales dont l’accessibilité, et cas concrets pour choisir le bon type de site.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-12-28",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/site-vitrine-ou-e-commerce",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Site vitrine ou site e-commerce : que choisir ?",
+       "item": "https://www.seokraft.fr/blog/site-vitrine-ou-e-commerce"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-refonte-site-internet": {
+  "path": "/blog/refonte-site-internet",
+  "title": "Faut-il refaire son site internet ? Les 8 signes – SEOKRAFT",
+  "description": "Site lent, daté, inadapté au mobile ou sans contacts ? Les 8 signes qu’une refonte s’impose, et comment la réussir sans perdre votre référencement.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Comment savoir si votre site internet doit être refait ?",
+     "description": "Site lent, daté, inadapté au mobile ou sans contacts ? Les 8 signes qu’une refonte s’impose, et comment la réussir sans perdre votre référencement.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-10-26",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/refonte-site-internet",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Comment savoir si votre site internet doit être refait ?",
+       "item": "https://www.seokraft.fr/blog/refonte-site-internet"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-wix-ou-site-sur-mesure": {
+  "path": "/blog/wix-ou-site-sur-mesure",
+  "title": "Wix ou site sur mesure : lequel choisir ? – SEOKRAFT",
+  "description": "Wix, Squarespace ou site sur mesure ? Coûts sur plusieurs années, liberté, référencement et propriété du site : une comparaison honnête.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Wix ou site sur mesure : lequel choisir pour votre entreprise ?",
+     "description": "Wix, Squarespace ou site sur mesure ? Coûts sur plusieurs années, liberté, référencement et propriété du site : une comparaison honnête.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-10-26",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/wix-ou-site-sur-mesure",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Wix ou site sur mesure : lequel choisir pour votre entreprise ?",
+       "item": "https://www.seokraft.fr/blog/wix-ou-site-sur-mesure"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-preparer-creation-site-internet": {
+  "path": "/blog/preparer-creation-site-internet",
+  "title": "Que préparer avant de créer son site internet ? – SEOKRAFT",
+  "description": "Objectifs, pages, textes, photos, nom de domaine, budget : la check-list pour préparer votre site internet et obtenir des devis comparables.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Que préparer avant de créer son site internet ?",
+     "description": "Objectifs, pages, textes, photos, nom de domaine, budget : la check-list pour préparer votre site internet et obtenir des devis comparables.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-10-26",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/preparer-creation-site-internet",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Que préparer avant de créer son site internet ?",
+       "item": "https://www.seokraft.fr/blog/preparer-creation-site-internet"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-site-internet-association": {
+  "path": "/blog/site-internet-association",
+  "title": "Créer le site internet de son association – SEOKRAFT",
+  "description": "Pages essentielles, adhésions et dons en ligne, budget, obligations légales : le guide pour créer un site d’association utile et durable.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Créer le site internet de son association : par où commencer ?",
+     "description": "Pages essentielles, adhésions et dons en ligne, budget, obligations légales : le guide pour créer un site d’association utile et durable.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-10-26",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/site-internet-association",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Créer le site internet de son association : par où commencer ?",
+       "item": "https://www.seokraft.fr/blog/site-internet-association"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-prix-site-internet": {
+  "path": "/blog/prix-site-internet",
+  "title": "Prix d’un site internet en 2027 : les critères – SEOKRAFT",
+  "description": "Combien coûte un site internet en 2027 ? Les 8 critères qui font varier le prix, comment lire un devis HT ou TTC, et un exemple concret de tarifs.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Combien coûte un site internet en 2027 ?",
+     "description": "Combien coûte un site internet en 2027 ? Les 8 critères qui font varier le prix, comment lire un devis HT ou TTC, et un exemple concret de tarifs.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-12-28",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/prix-site-internet",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Combien coûte un site internet en 2027 ?",
+       "item": "https://www.seokraft.fr/blog/prix-site-internet"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-futur-recherche-ia": {
+  "path": "/blog/futur-recherche-ia",
+  "title": "Aperçus IA et Mode IA en France : ce qui change – SEOKRAFT",
+  "description": "Aperçus IA et Mode IA en France depuis juillet 2026 : ce qui est disponible, les limites, les réglages de la Search Console et quoi faire pour votre site.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "AI Overviews et Mode IA en France : ce qui change pour votre site",
+     "description": "Aperçus IA et Mode IA en France depuis juillet 2026 : ce qui est disponible, les limites, les réglages de la Search Console et quoi faire pour votre site.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-12-28",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/futur-recherche-ia",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "AI Overviews et Mode IA en France : ce qui change pour votre site",
+       "item": "https://www.seokraft.fr/blog/futur-recherche-ia"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-etre-visible-chatgpt": {
+  "path": "/blog/etre-visible-chatgpt",
+  "title": "Comment rendre son entreprise visible sur ChatGPT ?",
+  "description": "Apparaître dans ChatGPT : comment l’outil choisit ses sources, les réglages à vérifier (OAI-SearchBot, Bing) et les actions concrètes à mener.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Comment rendre son entreprise visible sur ChatGPT ?",
+     "description": "Apparaître dans ChatGPT : comment l’outil choisit ses sources, les réglages à vérifier (OAI-SearchBot, Bing) et les actions concrètes à mener.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-12-28",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/etre-visible-chatgpt",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Comment rendre son entreprise visible sur ChatGPT ?",
+       "item": "https://www.seokraft.fr/blog/etre-visible-chatgpt"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-seo-vs-geo": {
+  "path": "/blog/seo-vs-geo",
+  "title": "SEO vs GEO : quelles différences ? – SEOKRAFT",
+  "description": "SEO et GEO comparés : objectifs, signaux, indicateurs et délais. Les priorités d’une TPE qui veut être trouvée sur Google et dans les IA.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "SEO vs GEO : quelles différences pour votre entreprise ?",
+     "description": "SEO et GEO comparés : objectifs, signaux, indicateurs et délais. Les priorités d’une TPE qui veut être trouvée sur Google et dans les IA.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-10-26",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/seo-vs-geo",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "SEO vs GEO : quelles différences pour votre entreprise ?",
+       "item": "https://www.seokraft.fr/blog/seo-vs-geo"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blog-geo": {
+  "path": "/blog/geo",
+  "title": "GEO : définition et actions pour être cité par les IA",
+  "description": "Le GEO (Generative Engine Optimization) expliqué simplement : comment les IA choisissent leurs sources et comment rendre votre entreprise citable.",
+  "noindex": false,
+  "article": true,
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BlogPosting",
+     "headline": "GEO : définition et actions concrètes pour être cité par les IA",
+     "description": "Le GEO (Generative Engine Optimization) expliqué simplement : comment les IA choisissent leurs sources et comment rendre votre entreprise citable.",
+     "datePublished": "2026-10-26",
+     "dateModified": "2026-10-26",
+     "image": "https://www.seokraft.fr/opengraph-image.jpg",
+     "inLanguage": "fr-FR",
+     "mainEntityOfPage": "https://www.seokraft.fr/blog/geo",
+     "author": {
+      "@type": "Person",
+      "name": "Marc Bretzner",
+      "url": "https://www.seokraft.fr/a-propos"
+     },
+     "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.seokraft.fr/#entreprise",
+      "name": "SEOKRAFT",
+      "url": "https://www.seokraft.fr"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Accueil",
+       "item": "https://www.seokraft.fr/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.seokraft.fr/blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "GEO : définition et actions concrètes pour être cité par les IA",
+       "item": "https://www.seokraft.fr/blog/geo"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

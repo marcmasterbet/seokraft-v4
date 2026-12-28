@@ -74,6 +74,8 @@ export async function POST(request: Request) {
     const name = oneLine(clean(data.name, 120));
     const email = clean(data.email, 254);
     const url = normaliseUrl(oneLine(clean(data.url, 300)));
+    /* Origine de la demande (page d'audit LinkedIn), notée dans la fiche CRM. */
+    const source = clean(data.source, 20) === 'linkedin' ? 'linkedin' : '';
 
     if (!emailPattern.test(email) || !name || !url) {
       return NextResponse.json({ error: 'Données invalides' }, { status: 400 });
@@ -135,7 +137,7 @@ export async function POST(request: Request) {
         const p = await upsertProspect({ email, website: url }, { source: 'audit', contactName: name, email, website: url, company: new URL(url).hostname.replace(/^www\./, '') }, (x) => {
           if (bid) { x.bulletinId = bid; x.score = done ? Number(done[1].replace(',', '.')) : x.score; }
           advance(x, 'audit_demande');
-          x.history.push(event(bid ? `Demande d’audit gratuit reçue · note ${done?.[1] ?? '?'}/20` : `Demande d’audit gratuit reçue · ${subject.split(' — ').pop()}`));
+          x.history.push(event((bid ? `Demande d’audit gratuit reçue · note ${done?.[1] ?? '?'}/20` : `Demande d’audit gratuit reçue · ${subject.split(' — ').pop()}`) + (source ? ' · venue de LinkedIn' : '')));
         });
         report = `FICHE DANS LE CRM : https://www.seokraft.fr/crm?p=${p.id}\n\n${report}`;
       } catch (e) { console.error('CRM (audit)', e instanceof Error ? e.message : e); }
