@@ -111,7 +111,10 @@ export async function upsertProspect(match: { id?: string; email?: string; websi
   let p = match.id && validId(match.id) ? await getProspect(match.id) : null;
   if (!p && (email || host)) {
     const all = await listProspects();
-    p = all.find((x) => (email && x.email.toLowerCase() === email) || (host && hostOf(x.website) === host)) ?? null;
+    /* Même site : même fiche. Même e-mail : même fiche seulement si elle n'a pas déjà un AUTRE site (sinon nouvelle fiche par site). */
+    p = (host ? all.find((x) => hostOf(x.website) === host) : undefined)
+      ?? all.find((x) => email && x.email.toLowerCase() === email && (!host || !x.website || hostOf(x.website) === host))
+      ?? null;
   }
   const created = !p;
   if (!p) { p = emptyProspect(newId()); p.source = fill.source; }
