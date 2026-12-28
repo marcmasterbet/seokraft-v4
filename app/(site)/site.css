@@ -578,3 +578,5 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 #audit-visibilite .av-x{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px 28px}
 #audit-visibilite .av-x h3{margin:6px 0 6px}#audit-visibilite .av-x p{margin:0;max-width:620px}#audit-visibilite .av-x .bt{flex:none}
 @media (max-width:760px){#audit-visibilite .av-2{grid-template-columns:1fr}#audit-visibilite .av-x{flex-direction:column;align-items:flex-start}}
+body:has(.av-iah) nav.menu,body:has(.av-iah) header a.lift,body:has(.av-iah) #mega,body:has(.av-iah) .burger,body:has(.av-iah) .mnav{display:none!important}
+#audit-gratuit .a2-q small{white-space:nowrap}
